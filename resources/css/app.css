@@ -28,6 +28,27 @@
     --color-accent: var(--color-neutral-800);
     --color-accent-content: var(--color-neutral-800);
     --color-accent-foreground: var(--color-white);
+
+    /* Public site */
+    --breakpoint-wide: 53.75rem;
+
+    --color-ink: #111314;
+    --color-soft: #565e63;
+    --color-line: #d9dddf;
+    --color-mist: #f1f3f4;
+
+    --text-display: clamp(2.625rem, 5.1vw, 4.625rem);
+    --text-display--line-height: 1.02;
+    --text-display--letter-spacing: -0.03em;
+    --text-display--font-weight: 800;
+    --text-heading: clamp(2.125rem, 3.9vw, 3.5rem);
+    --text-heading--line-height: 1.05;
+    --text-heading--letter-spacing: -0.03em;
+    --text-heading--font-weight: 800;
+}
+
+@utility site-container {
+    @apply mx-auto w-full max-w-[85rem] px-5 wide:px-11;
 }
 
 @layer theme {
@@ -45,6 +66,11 @@
     ::backdrop,
     ::file-selector-button {
         border-color: var(--color-gray-200, currentColor);
+    }
+
+    .site :focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 4px;
     }
 }
 
@@ -65,11 +91,3 @@ select:focus[data-flux-control] {
 /* \[:where(&)\]:size-4 {
     @apply size-4;
 } */
-
-#rotating-headings h1 {
-    display: none;
-}
-
-#rotating-headings h1.active {
-    display: block;
-}

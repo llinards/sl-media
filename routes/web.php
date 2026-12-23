@@ -7,10 +7,6 @@ use App\Livewire\Settings\TwoFactor;
 use Illuminate\Support\Facades\Route;
 use Laravel\Fortify\Features;
 
-Route::get('/', function () {
-    return view('welcome');
-})->name('home');
-
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
     ->name('dashboard');
@@ -32,4 +28,20 @@ Route::middleware(['auth'])->group(function () {
             ),
         )
         ->name('two-factor.show');
+});
+
+/*
+ * Each language ends with its own fallback, so a mistyped address gets a "not found" page in that language.
+ * English comes first because Laravel uses the first fallback that matches.
+ */
+Route::middleware('locale:en')->prefix('en')->name('en.')->group(function () {
+    Route::view('/', 'site.home')->name('home');
+
+    Route::fallback(fn () => abort(404))->name('not-found');
+});
+
+Route::middleware('locale:lv')->group(function () {
+    Route::view('/', 'site.home')->name('home');
+
+    Route::fallback(fn () => abort(404))->name('not-found');
 });

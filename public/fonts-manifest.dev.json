@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "style": {
+    "inline": "@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/25530b958d6d1f35.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/2d117935f17a01ed.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/9072adc0dda601fd.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/a76b129af9922034.woff\") format(\"woff\");\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/0a4f2acbf7553e30.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/c30bae0cc68ce46f.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/20f2716c1f5d09be.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/60b8bc2b2b2d183d.woff\") format(\"woff\");\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/5f3175aa137a621a.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/5848b5eabf5fa55b.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/745f4c0462019da6.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/7caf459287e12f0f.woff\") format(\"woff\");\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/8d730df404993300.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/248bcb506d5f9434.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/6d0783a09d1fccee.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/9ed5ce226a03e40c.woff\") format(\"woff\");\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n:root {\n  --font-site: \"Schibsted Grotesk\", system-ui, sans-serif;\n}\n\n.font-site {\n  font-family: var(--font-site);\n}\n",
+    "familyStyles": {
+      "site": "@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/25530b958d6d1f35.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/2d117935f17a01ed.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/9072adc0dda601fd.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/a76b129af9922034.woff\") format(\"woff\");\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/0a4f2acbf7553e30.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/c30bae0cc68ce46f.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/20f2716c1f5d09be.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/60b8bc2b2b2d183d.woff\") format(\"woff\");\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/5f3175aa137a621a.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/5848b5eabf5fa55b.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/745f4c0462019da6.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/7caf459287e12f0f.woff\") format(\"woff\");\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/8d730df404993300.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/248bcb506d5f9434.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Schibsted Grotesk\";\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/6d0783a09d1fccee.woff2\") format(\"woff2\"),\n    url(\"https://sl-media.test:5174/__laravel_vite_plugin__/fonts/9ed5ce226a03e40c.woff\") format(\"woff\");\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n.font-site {\n  font-family: var(--font-site);\n}"
+    },
+    "variables": {
+      "site": "--font-site: \"Schibsted Grotesk\", system-ui, sans-serif;"
+    }
+  },
+  "preloads": [
+    {
+      "alias": "site",
+      "family": "Schibsted Grotesk",
+      "weight": 400,
+      "style": "normal",
+      "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/25530b958d6d1f35.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "site",
+      "family": "Schibsted Grotesk",
+      "weight": 400,
+      "style": "normal",
+      "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/9072adc0dda601fd.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "site",
+      "family": "Schibsted Grotesk",
+      "weight": 800,
+      "style": "normal",
+      "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/8d730df404993300.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "site",
+      "family": "Schibsted Grotesk",
+      "weight": 800,
+      "style": "normal",
+      "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/6d0783a09d1fccee.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    }
+  ],
+  "families": {
+    "site": {
+      "family": "Schibsted Grotesk",
+      "variable": "--font-site",
+      "fallbacks": [
+        "system-ui",
+        "sans-serif"
+      ],
+      "variants": {
+        "400:normal": {
+          "files": [
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/25530b958d6d1f35.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/2d117935f17a01ed.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/9072adc0dda601fd.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/a76b129af9922034.woff",
+              "format": "woff",
+              "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+            }
+          ]
+        },
+        "500:normal": {
+          "files": [
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/0a4f2acbf7553e30.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/c30bae0cc68ce46f.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/20f2716c1f5d09be.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/60b8bc2b2b2d183d.woff",
+              "format": "woff",
+              "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+            }
+          ]
+        },
+        "700:normal": {
+          "files": [
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/5f3175aa137a621a.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/5848b5eabf5fa55b.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/745f4c0462019da6.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/7caf459287e12f0f.woff",
+              "format": "woff",
+              "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+            }
+          ]
+        },
+        "800:normal": {
+          "files": [
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/8d730df404993300.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/248bcb506d5f9434.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/6d0783a09d1fccee.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+            },
+            {
+              "url": "https://sl-media.test:5174/__laravel_vite_plugin__/fonts/9ed5ce226a03e40c.woff",
+              "format": "woff",
+              "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
