@@ -84,6 +84,7 @@ return [
     ],
     'footer' => [
         'registration_number' => 'Reg. no.',
+        'prices' => 'Prices',
         'privacy' => 'Privacy policy',
     ],
 ];

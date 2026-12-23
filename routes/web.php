@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\PriceController;
 use App\Http\Controllers\ProjectController;
 use App\Http\Controllers\ServiceController;
 use App\Http\Controllers\SitemapController;
@@ -53,6 +54,7 @@ Route::middleware('locale:en')->prefix('en')->name('en.')->group(function () use
     Route::get('work/{project}', [ProjectController::class, 'show'])->name('projects.show');
     Route::get('shopify-store-development', ServiceController::class)->defaults('service', 'shopify')->name('services.shopify');
     Route::get('booking-system-development', ServiceController::class)->defaults('service', 'booking')->name('services.booking');
+    Route::get('website-prices', PriceController::class)->name('prices');
     Route::get('about', $showAboutPage)->name('about');
     Route::view('privacy-policy', 'site.privacy.en')->name('privacy');
 
@@ -65,6 +67,7 @@ Route::middleware('locale:lv')->group(function () use ($showAboutPage) {
     Route::get('darbi/{project}', [ProjectController::class, 'show'])->name('projects.show');
     Route::get('shopify-veikalu-izstrade', ServiceController::class)->defaults('service', 'shopify')->name('services.shopify');
     Route::get('rezervaciju-sistemu-izstrade', ServiceController::class)->defaults('service', 'booking')->name('services.booking');
+    Route::get('cik-maksa-majaslapas-izveide', PriceController::class)->name('prices');
     Route::get('par-mums', $showAboutPage)->name('about');
     Route::view('privatuma-politika', 'site.privacy.lv')->name('privacy');
 

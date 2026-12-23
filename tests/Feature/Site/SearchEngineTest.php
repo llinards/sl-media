@@ -26,6 +26,7 @@ it('lists every public page in both languages in the sitemap', function () {
         '/', '/en', '/darbi', '/en/work', '/darbi/piemers', '/en/work/piemers', '/privatuma-politika', '/en/privacy-policy',
         '/shopify-veikalu-izstrade', '/en/shopify-store-development',
         '/rezervaciju-sistemu-izstrade', '/en/booking-system-development',
+        '/cik-maksa-majaslapas-izveide', '/en/website-prices',
     ]));
     $response->assertSee('hreflang="en" href="'.url('/en/work/piemers').'"', false);
 });

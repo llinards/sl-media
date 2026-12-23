@@ -47,4 +47,19 @@ return [
         'booking' => ['projects' => ['vingrosanas-studija', 'siguldas-skati']],
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Starting Prices
+    |--------------------------------------------------------------------------
+    |
+    | In whole euros. They are shown on the price page and the service pages.
+    |
+    */
+
+    'prices' => [
+        'website' => 1000,
+        'shopify' => 2000,
+        'booking' => 3500,
+    ],
+
 ];

@@ -1,0 +1,46 @@
+<?php
+
+return [
+    'title' => 'How much does a business website cost?',
+    'description' => 'Our websites start from :website, online shops from :shopify and websites with a booking system from :booking. See what the price depends on.',
+    'heading' => 'How much does a website cost?',
+    'lead' => 'A business website from us costs from :website. You will know the exact price before we start.',
+    'cta' => 'Find out the price of yours',
+    'offers' => [
+        'heading' => 'Starting prices',
+        'from' => 'from :price',
+        'items' => [
+            'website' => ['title' => 'Business website', 'text' => 'Built individually, so clients understand right away what you offer and how to reach you.'],
+            'shopify' => ['title' => 'Online shop', 'text' => 'A Shopify store with a design made for your brand.'],
+            'booking' => ['title' => 'Website with a booking system', 'text' => 'Clients choose a time and pay online themselves, and you manage everything in one place.'],
+        ],
+    ],
+    'factors' => [
+        'heading' => 'What the price depends on',
+        'items' => [
+            ['title' => 'Design', 'text' => 'The more different pages there are to build, the more work it takes.'],
+            ['title' => 'Features', 'text' => 'A shop, bookings and payments take more work than a page with information.'],
+            ['title' => 'Languages', 'text' => 'Every language needs its own texts, and those have to be added and checked too.'],
+            ['title' => 'Texts and images', 'text' => 'If they are already prepared, there is less work.'],
+            ['title' => 'Other systems', 'text' => 'For example, if the website has to connect to your stock, delivery or accounting.'],
+            ['title' => 'Your current website', 'text' => 'Sometimes improving it is enough, and you don’t need a new one at all.'],
+        ],
+    ],
+    'running' => [
+        'heading' => 'What you also pay after launch',
+        'items' => [
+            ['title' => 'Domain', 'text' => 'An address ending in .lv costs €12 plus VAT a year.'],
+            ['title' => 'Server', 'text' => 'This is where the website is kept, and the cost depends on its size. For a Shopify store, the server is already included in the subscription.'],
+            ['title' => 'Shopify subscription', 'text' => 'Only needed for an online shop. The basic plan costs around €30 a month.'],
+            ['title' => 'Payment fees', 'text' => 'If clients pay online, the payment service keeps a small part. For example, Stripe takes 1.5% and €0.25 for a European card.'],
+        ],
+    ],
+    'questions' => [
+        'heading' => 'Common questions',
+        'items' => [
+            ['title' => 'Why do others offer websites for less?', 'text' => 'Often it is a ready-made template filled with your texts and images. If you only need a simple page with contact details, that can be enough. We build every website individually.'],
+            ['title' => 'When will we know the exact price?', 'text' => 'After we talk about what you need, and always before we start.'],
+            ['title' => 'We already have a website. Can it be improved?', 'text' => 'Send us the address, and we will tell you for free what we would change and whether a new one is worth it.'],
+        ],
+    ],
+];

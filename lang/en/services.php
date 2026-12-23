@@ -35,7 +35,7 @@ return [
         'questions' => [
             'heading' => 'Common questions',
             'items' => [
-                ['title' => 'How much does a Shopify store cost?', 'text' => 'It depends on the design, the number of products, and which payment and delivery methods you need. Tell us what you sell, and you will know the price before we start.'],
+                ['title' => 'How much does a Shopify store cost?', 'text' => 'A Shopify store from us costs from :shopify. The price depends on the design, the number of products, and which payment and delivery methods you need. You will know the exact amount before we start.', 'link' => ['page' => 'prices', 'text' => 'See all prices']],
                 ['title' => 'Do we pay for Shopify itself separately?', 'text' => 'Yes. Shopify is a monthly subscription that you pay directly to Shopify. The amount depends on the plan, and we will help you choose one that doesn’t charge you for things you don’t need.'],
                 ['title' => 'Shopify or WooCommerce?', 'text' => 'Shopify is easier to maintain, because you don’t have to think about the server and updates. WooCommerce has no required monthly subscription, but the server, updates and security are up to you. We build Shopify stores.'],
                 ['title' => 'Can you move the shop we already have?', 'text' => 'Usually, yes. Send us the address, and we will tell you what can be moved and what is better built from scratch.'],
@@ -76,7 +76,7 @@ return [
         'questions' => [
             'heading' => 'Common questions',
             'items' => [
-                ['title' => 'How much does a booking system cost?', 'text' => 'It depends on what the system has to do: whether you need payments, memberships and several languages. Tell us how you work, and you will know the price before we start.'],
+                ['title' => 'How much does a booking system cost?', 'text' => 'A website with a booking system from us costs from :booking. The price depends on what the system has to do: whether you need payments, memberships and several languages. You will know the exact amount before we start.', 'link' => ['page' => 'prices', 'text' => 'See all prices']],
                 ['title' => 'Can the system be added to the website we already have?', 'text' => 'Often, yes. Send us the address, and we will tell you whether it can be extended or a new one makes more sense.'],
                 ['title' => 'Who is online booking useful for?', 'text' => 'Anyone whose clients book a time or a place: studios, salons, coaches, holiday houses, saunas and medical practices.'],
                 ['title' => 'Will we be able to change the schedule and prices ourselves?', 'text' => 'Yes. You do all of that in the admin panel, and it takes no programming.'],

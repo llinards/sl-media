@@ -35,7 +35,7 @@ return [
         'questions' => [
             'heading' => 'Biežākie jautājumi',
             'items' => [
-                ['title' => 'Cik maksā Shopify veikala izstrāde?', 'text' => 'Tas atkarīgs no dizaina, preču daudzuma un tā, kādi maksājumu un piegādes veidi vajadzīgi. Pastāstiet, ko pārdodat, un cenu uzzināsiet pirms darba sākuma.'],
+                ['title' => 'Cik maksā Shopify veikala izstrāde?', 'text' => 'Shopify veikals pie mums maksā no :shopify. Cena atkarīga no dizaina, preču daudzuma un tā, kādi maksājumu un piegādes veidi vajadzīgi. Precīzu summu uzzināsiet pirms darba sākuma.', 'link' => ['page' => 'prices', 'text' => 'Skatīt visas cenas']],
                 ['title' => 'Vai par pašu Shopify jāmaksā atsevišķi?', 'text' => 'Jā. Shopify ir ikmēneša abonements, ko maksājat tieši Shopify. Summa atkarīga no plāna, un palīdzēsim izvēlēties tādu, kurā nav jāmaksā par lieko.'],
                 ['title' => 'Shopify vai WooCommerce?', 'text' => 'Shopify ir vieglāk uzturēt, jo par serveri un atjauninājumiem jums nav jādomā. WooCommerce nav obligāta ikmēneša abonementa, toties par serveri, atjauninājumiem un drošību jārūpējas pašiem. Mēs veidojam Shopify veikalus.'],
                 ['title' => 'Vai var pārcelt veikalu, kas mums jau ir?', 'text' => 'Parasti jā. Atsūtiet veikala adresi, un mēs pateiksim, ko var pārnest un ko labāk veidot no jauna.'],
@@ -76,7 +76,7 @@ return [
         'questions' => [
             'heading' => 'Biežākie jautājumi',
             'items' => [
-                ['title' => 'Cik maksā rezervāciju sistēma?', 'text' => 'Tas atkarīgs no tā, kas sistēmai jāprot: vai vajadzīga apmaksa, abonementi un vairākas valodas. Pastāstiet, kā strādājat, un cenu uzzināsiet pirms darba sākuma.'],
+                ['title' => 'Cik maksā rezervāciju sistēma?', 'text' => 'Mājaslapa ar rezervāciju sistēmu pie mums maksā no :booking. Cena atkarīga no tā, kas sistēmai jāprot: vai vajadzīga apmaksa, abonementi un vairākas valodas. Precīzu summu uzzināsiet pirms darba sākuma.', 'link' => ['page' => 'prices', 'text' => 'Skatīt visas cenas']],
                 ['title' => 'Vai sistēmu var pievienot mājaslapai, kas mums jau ir?', 'text' => 'Bieži vien jā. Atsūtiet lapas adresi, un mēs pateiksim, vai to var papildināt vai labāk veidot jaunu.'],
                 ['title' => 'Kam noder pieraksts tiešsaistē?', 'text' => 'Visiem, kuru klienti rezervē laiku vai vietu: studijām, saloniem, treneriem, brīvdienu mājām, pirtīm un ārstu praksēm.'],
                 ['title' => 'Vai varēsim paši mainīt grafiku un cenas?', 'text' => 'Jā. To visu dara administrācijas panelī, un programmēšana tam nav vajadzīga.'],

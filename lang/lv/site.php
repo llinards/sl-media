@@ -84,6 +84,7 @@ return [
     ],
     'footer' => [
         'registration_number' => 'Reģ. nr.',
+        'prices' => 'Cenas',
         'privacy' => 'Privātuma politika',
     ],
 ];
