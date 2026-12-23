@@ -27,6 +27,10 @@ class ProjectController extends Controller
         return view('site.projects.show', [
             'project' => $project,
             'nextProject' => $project->next(),
+            'service' => array_find_key(
+                config('site.services'),
+                fn (array $service): bool => in_array($project->slug, $service['projects'], true),
+            ),
         ]);
     }
 }

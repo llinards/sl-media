@@ -6,16 +6,6 @@ use Illuminate\Http\Request;
 use Illuminate\Testing\TestResponse;
 
 /**
- * @return list<array<string, mixed>>
- */
-function structuredData(TestResponse $response): array
-{
-    preg_match('~<script type="application/ld\+json">(.*?)</script>~s', $response->assertOk()->getContent(), $matches);
-
-    return json_decode($matches[1] ?? '{}', true, flags: JSON_THROW_ON_ERROR)['@graph'] ?? [];
-}
-
-/**
  * Request an address exactly as written, because the usual helpers remove a slash at the end.
  *
  * @param  array<string, string>  $server
@@ -34,6 +24,7 @@ it('lists every public page in both languages in the sitemap', function () {
 
     expect($addresses)->toEqualCanonicalizing(array_map(url(...), [
         '/', '/en', '/darbi', '/en/work', '/darbi/piemers', '/en/work/piemers', '/privatuma-politika', '/en/privacy-policy',
+        '/rezervaciju-sistemu-izstrade', '/en/booking-system-development',
     ]));
     $response->assertSee('hreflang="en" href="'.url('/en/work/piemers').'"', false);
 });

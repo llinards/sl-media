@@ -32,4 +32,18 @@ return [
 
     'about_published' => false,
 
+    /*
+    |--------------------------------------------------------------------------
+    | Service Pages
+    |--------------------------------------------------------------------------
+    |
+    | Every service has a page with its own address in routes/web.php and its
+    | texts in lang/{lv,en}/services.php. The projects are shown as proof.
+    |
+    */
+
+    'services' => [
+        'booking' => ['projects' => ['vingrosanas-studija', 'siguldas-skati']],
+    ],
+
 ];

@@ -2,6 +2,11 @@
 
 <footer class="bg-ink text-base text-[#b9c0c4]">
     <div class="site-container pb-11">
+        <nav aria-label="{{ __('site.nav.services') }}" class="flex flex-wrap gap-x-7.5 gap-y-2.5 pb-6">
+            @foreach (array_keys(config('site.services')) as $service)
+                <a href="{{ LocalizedUrl::to("services.{$service}") }}" class="underline-offset-4 hover:underline">{{ __("services.{$service}.name") }}</a>
+            @endforeach
+        </nav>
         <div class="flex flex-wrap justify-between gap-x-7.5 gap-y-2.5 border-t border-[#33393d] pt-6">
             <span>&copy; {{ now()->year }} {{ config('site.name') }}</span>
             <span>{{ __('site.footer.registration_number') }} {{ config('site.registration_number') }}</span>

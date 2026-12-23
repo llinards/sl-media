@@ -43,6 +43,28 @@ class StructuredData
     }
 
     /**
+     * Describe one service and where its page belongs.
+     *
+     * @return array<string, mixed>
+     */
+    public static function service(string $name, string $description, string $url): array
+    {
+        $home = LocalizedUrl::to('home', locale: 'lv');
+
+        return self::graph([
+            [
+                '@type' => 'Service',
+                'name' => $name,
+                'description' => $description,
+                'url' => $url,
+                'provider' => ['@type' => 'ProfessionalService', '@id' => "{$home}#company", 'name' => 'S&L Media', 'url' => $home],
+                'areaServed' => ['@type' => 'Country', 'name' => 'Latvia'],
+            ],
+            self::trail([$name => $url]),
+        ]);
+    }
+
+    /**
      * Describe where a page belongs, starting from the homepage.
      *
      * @param  array<string, string>  $pages  Page names and their addresses.
@@ -50,13 +72,22 @@ class StructuredData
      */
     public static function breadcrumbs(array $pages): array
     {
+        return self::graph([self::trail($pages)]);
+    }
+
+    /**
+     * @param  array<string, string>  $pages
+     * @return array<string, mixed>
+     */
+    private static function trail(array $pages): array
+    {
         $items = [];
 
         foreach (['S&L Media' => LocalizedUrl::to('home')] + $pages as $name => $url) {
             $items[] = ['@type' => 'ListItem', 'position' => count($items) + 1, 'name' => (string) $name, 'item' => $url];
         }
 
-        return self::graph([['@type' => 'BreadcrumbList', 'itemListElement' => $items]]);
+        return ['@type' => 'BreadcrumbList', 'itemListElement' => $items];
     }
 
     /**

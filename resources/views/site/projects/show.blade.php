@@ -39,7 +39,13 @@
                 @foreach (['industry', 'deliverables'] as $fact)
                     <div>
                         <dt class="text-base text-soft">{{ __("site.projects.{$fact}") }}</dt>
-                        <dd class="mt-0.5 text-[1.1875rem]/[1.35] font-bold">{{ $project->text($fact) }}</dd>
+                        <dd class="mt-0.5 text-[1.1875rem]/[1.35] font-bold">
+                            @if ($fact === 'deliverables' && $service)
+                                <a href="{{ LocalizedUrl::to("services.{$service}") }}" class="underline underline-offset-4">{{ $project->text($fact) }}</a>
+                            @else
+                                {{ $project->text($fact) }}
+                            @endif
+                        </dd>
                     </div>
                 @endforeach
                 @if ($project->technologies)

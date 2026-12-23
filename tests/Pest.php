@@ -1,5 +1,9 @@
 <?php
 
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Testing\TestResponse;
+use Tests\TestCase;
+
 /*
 |--------------------------------------------------------------------------
 | Test Case
@@ -11,8 +15,8 @@
 |
 */
 
-pest()->extend(Tests\TestCase::class)
-    ->use(Illuminate\Foundation\Testing\RefreshDatabase::class)
+pest()->extend(TestCase::class)
+    ->use(RefreshDatabase::class)
     ->in('Feature');
 
 /*
@@ -44,4 +48,16 @@ expect()->extend('toBeOne', function () {
 function something()
 {
     // ..
+}
+
+/**
+ * Read the schema.org data that a page gives to search engines.
+ *
+ * @return list<array<string, mixed>>
+ */
+function structuredData(TestResponse $response): array
+{
+    preg_match('~<script type="application/ld\+json">(.*?)</script>~s', $response->assertOk()->getContent(), $matches);
+
+    return json_decode($matches[1] ?? '{}', true, flags: JSON_THROW_ON_ERROR)['@graph'] ?? [];
 }
