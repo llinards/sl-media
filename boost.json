@@ -1,11 +1,21 @@
 {
     "agents": [
-        "phpstorm"
+        "claude_code"
     ],
-    "editors": [
-        "phpstorm"
-    ],
-    "guidelines": [
-        "laravel/fortify"
+    "cloud": true,
+    "guidelines": true,
+    "mcp": true,
+    "nightwatch": true,
+    "sail": false,
+    "skills": [
+        "infer-conventions",
+        "deploying-to-cloud",
+        "fortify-development",
+        "laravel-best-practices",
+        "testing-best-practices",
+        "configure-nightwatch",
+        "fluxui-development",
+        "volt-development",
+        "tailwindcss-development"
     ]
 }
