@@ -46,6 +46,7 @@ class ReviewRequestForm extends Component
         $this->validate();
 
         $enquiry = ContactUsMessage::create([
+            'locale' => app()->getLocale(),
             'website' => $this->website ?: null,
             'email' => $this->email,
             'question' => $this->message ?: null,

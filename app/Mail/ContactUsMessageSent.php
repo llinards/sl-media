@@ -47,6 +47,7 @@ class ContactUsMessageSent extends Mailable
                     'Mājaslapa' => $this->enquiry->website,
                     'E-pasts' => $this->enquiry->email,
                     'Ziņa' => $this->enquiry->question,
+                    'Valoda' => $this->enquiry->locale === 'en' ? 'Angļu' : 'Latviešu',
                 ]),
             ],
         );

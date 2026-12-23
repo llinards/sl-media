@@ -1,4 +1,4 @@
-{{-- Not named here: the companies that host the server and handle the email. --}}
+{{-- Not named here: the company that sends the enquiry emails. --}}
 <x-layouts.main title="Privātuma politika" description="Kādus datus S&L Media vāc šajā mājaslapā, kāpēc, un kādas ir jūsu tiesības.">
     <x-site.article title="Privātuma politika">
         <p>Šeit aprakstīts, kādus datus vācam šajā mājaslapā, kāpēc tas vajadzīgs un kādas ir jūsu tiesības.</p>
@@ -11,6 +11,7 @@
 
         <h2>Kādus datus vācam</h2>
         <p>Pieteikuma formā saņemam to, ko tajā ierakstāt: mājaslapas adresi, e-pastu un ziņu. Obligāts ir tikai e-pasts.</p>
+        <p>Saglabājam arī to, vai lapu skatījāties latviešu vai angļu valodā, lai zinātu, kurā valodā jums atbildēt.</p>
         <p>Lai lapa darbotos droši, serveris apmeklējuma laikā saglabā arī IP adresi un pārlūka veidu.</p>
         <p>Lapas darbības uzraudzībai izmantojam pakalpojumu „Laravel Nightwatch”, kas saņem tehniskus datus par apmeklējumu, arī IP adresi.</p>
 
@@ -18,7 +19,8 @@
         <p>Pieteikuma datus izmantojam tikai, lai jums atbildētu. To darām ar jūsu piekrišanu, ko dodat, nosūtot formu.</p>
 
         <h2>Kur dati glabājas</h2>
-        <p>Pieteikums tiek saglabāts šīs mājaslapas serverī un nosūtīts mums e-pastā.</p>
+        <p>Pieteikums tiek saglabāts šīs mājaslapas serverī un nosūtīts mums e-pastā. Serveri nodrošina „DigitalOcean”, bet mūsu e-pastu – „Google”.</p>
+        <p>„DigitalOcean”, „Google” un „Laravel” ir ASV uzņēmumi, tāpēc daļa datu var tikt apstrādāta ārpus Eiropas Savienības.</p>
         <p>Pieteikumu glabājam tik ilgi, cik vajadzīgs, lai jums atbildētu un vienotos par darbu, vai līdz lūdzat to dzēst.</p>
 
         <h2>Sīkdatnes</h2>

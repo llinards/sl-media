@@ -11,6 +11,7 @@
 
         <h2>What we collect</h2>
         <p>The request form sends us what you type into it: a website address, an email address and a message. Only the email address is required.</p>
+        <p>We also save whether you used the website in Latvian or English, so we know which language to answer in.</p>
         <p>To keep the website secure, the server also stores your IP address and browser type during your visit.</p>
         <p>To monitor how the website runs, we use a service called Laravel Nightwatch, which receives technical data about visits, including the IP address.</p>
 
@@ -18,7 +19,8 @@
         <p>We use the data in your request only to answer you. We do this with your consent, which you give by sending the form.</p>
 
         <h2>Where it is stored</h2>
-        <p>Your request is saved on this website’s server and sent to us by email.</p>
+        <p>Your request is saved on this website’s server and sent to us by email. The server is provided by DigitalOcean, and our email by Google.</p>
+        <p>DigitalOcean, Google and Laravel are US companies, so some of the data may be processed outside the European Union.</p>
         <p>We keep your request for as long as we need to answer you and agree on the work, or until you ask us to delete it.</p>
 
         <h2>Cookies</h2>

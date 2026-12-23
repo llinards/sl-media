@@ -33,6 +33,24 @@ it('saves and emails a request', function (string $email) {
     'copied with spaces around it' => "\u{00A0}anna@example.lv ",
 ]);
 
+it('tells which language the visitor used', function (string $locale, string $language) {
+    app()->setLocale($locale);
+    $form = Livewire::test(ReviewRequestForm::class);
+    app()->setLocale(config('app.locale'));
+
+    $form->set('email', 'anna@example.lv')->set('terms', true)->call('submit')->assertHasNoErrors();
+
+    $this->assertDatabaseHas('contact_us_messages', ['email' => 'anna@example.lv', 'locale' => $locale]);
+    Mail::assertSent(ContactUsMessageSent::class, function (ContactUsMessageSent $mail) use ($language) {
+        $mail->assertSeeInOrderInHtml(['Valoda', $language]);
+
+        return true;
+    });
+})->with([
+    'Latvian' => ['lv', 'Latviešu'],
+    'English' => ['en', 'Angļu'],
+]);
+
 it('rejects anything that is not an email', function (string $email) {
     Livewire::test(ReviewRequestForm::class)
         ->set('email', $email)
