@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Support\ProjectImage;
 use Database\Factories\ProjectFactory;
 use Illuminate\Database\Eloquent\Attributes\Scope;
 use Illuminate\Database\Eloquent\Builder;
@@ -80,6 +81,22 @@ class Project extends Model
         $path = $this->getAttribute("{$variant}_image");
 
         return $path === null ? null : asset("storage/{$path}");
+    }
+
+    /**
+     * Get the address of a smaller version of the computer screenshot, which shows its first screen.
+     */
+    public function previewUrl(int $width): ?string
+    {
+        return $this->desktop_image === null ? null : asset('storage/'.ProjectImage::previewPath($this->desktop_image, $width));
+    }
+
+    /**
+     * List the smaller versions for a "srcset" attribute, so the browser can pick the one it needs.
+     */
+    public function previewSources(): string
+    {
+        return implode(', ', array_map(fn (int $width): string => "{$this->previewUrl($width)} {$width}w", ProjectImage::PREVIEW_WIDTHS));
     }
 
     /**

@@ -3,6 +3,7 @@
 namespace App\Console\Commands;
 
 use App\Models\Project;
+use App\Support\ProjectImage;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
 use Illuminate\Console\Command;
@@ -57,6 +58,10 @@ class ImportProjects extends Command
             if (is_file($source)) {
                 $images["{$variant}_image"] = Storage::disk('public')->putFileAs("projects/{$slug}", new File($source), "{$variant}.webp");
             }
+        }
+
+        if (isset($images['desktop_image'])) {
+            ProjectImage::storePreviews($images['desktop_image']);
         }
 
         return $images;

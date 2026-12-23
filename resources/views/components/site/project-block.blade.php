@@ -50,13 +50,7 @@
             class="project-frame rounded-[10px] bg-white/10 shadow-[0_22px_54px_rgba(0,0,0,0.26)]"
             style="view-transition-name: shot-{{ $project->slug }}"
         >
-            <img
-                src="{{ $project->imageUrl('desktop') }}"
-                alt="{{ __('site.projects.image_alt', ['name' => $project->name]) }}"
-                loading="lazy"
-                decoding="async"
-                class="w-full"
-            />
+            <x-site.screenshot :$project scrolls sizes="(min-width: 53.75rem) 60vw, 100vw" loading="lazy" decoding="async" />
         </div>
     </div>
 </article>

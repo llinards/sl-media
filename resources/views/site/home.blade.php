@@ -19,12 +19,7 @@
                     class="project-frame rounded-[14px] bg-mist ring-1 ring-line"
                     style="view-transition-name: shot-{{ $openingProject->slug }}"
                 >
-                    <img
-                        src="{{ $openingProject->imageUrl('desktop') }}"
-                        alt="{{ __('site.projects.image_alt', ['name' => $openingProject->name]) }}"
-                        fetchpriority="high"
-                        class="w-full"
-                    />
+                    <x-site.screenshot :project="$openingProject" sizes="(min-width: 85rem) 79.5rem, 100vw" fetchpriority="high" />
                 </div>
             @endif
             <div class="flex flex-wrap justify-between gap-x-7.5 gap-y-2 pt-4 text-base text-soft">

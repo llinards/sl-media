@@ -15,11 +15,13 @@
     {{ $attributes->class('relative aspect-4/5 overflow-hidden rounded-[14px] bg-mist ring-1 ring-line wide:aspect-[1440/800]')->style("--split: {$split}%") }}
 >
     <div class="{{ $screen }}">
-        <img
-            src="{{ $project->imageUrl('desktop') }}"
-            alt="{{ __('site.projects.new_alt', ['name' => $project->name]) }}"
-            class="w-full"
-            @if ($intro) fetchpriority="high" @else loading="lazy" @endif
+        {{-- On phones the frame is tall, so the image is about twice as wide as the screen. --}}
+        <x-site.screenshot
+            :$project
+            :alt="__('site.projects.new_alt', ['name' => $project->name])"
+            sizes="(min-width: 85rem) 79.5rem, (min-width: 53.75rem) 100vw, 200vw"
+            :fetchpriority="$intro ? 'high' : null"
+            :loading="$intro ? null : 'lazy'"
         />
     </div>
     <div data-needs-js class="absolute inset-0 [clip-path:inset(0_calc(100%-var(--split))_0_0)]">

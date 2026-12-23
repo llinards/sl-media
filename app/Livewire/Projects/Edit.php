@@ -6,7 +6,6 @@ use App\Models\Project;
 use App\Support\ProjectImage;
 use Flux\Flux;
 use Illuminate\Contracts\View\View;
-use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 use Illuminate\Validation\ValidationException;
@@ -176,7 +175,7 @@ class Edit extends Component
         $images = $this->storedImages($this->project);
 
         $this->project->delete();
-        Storage::disk('public')->delete($images);
+        ProjectImage::delete($images);
 
         Flux::toast(variant: 'success', text: "{$this->project->name} is deleted.");
 
@@ -222,7 +221,7 @@ class Edit extends Component
 
         $project->save();
 
-        Storage::disk('public')->delete(array_values(array_diff($oldImages, $this->storedImages($project))));
+        ProjectImage::delete(array_values(array_diff($oldImages, $this->storedImages($project))));
 
         $isNew = $this->project === null;
         $this->project = $project;

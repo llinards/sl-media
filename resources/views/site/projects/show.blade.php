@@ -30,12 +30,7 @@
             >
                 {{-- Only a draft can be without its image. --}}
                 @if ($project->desktop_image)
-                    <img
-                        src="{{ $project->imageUrl('desktop') }}"
-                        alt="{{ __('site.projects.image_alt', ['name' => $project->name]) }}"
-                        fetchpriority="high"
-                        class="w-full"
-                    />
+                    <x-site.screenshot :$project sizes="(min-width: 85rem) 79.5rem, 100vw" fetchpriority="high" />
                 @endif
             </div>
             <dl class="grid grid-cols-2 gap-8 pt-11 wide:grid-cols-4">

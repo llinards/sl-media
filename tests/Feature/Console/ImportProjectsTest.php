@@ -14,6 +14,7 @@ it('loads the six projects with their images', function () {
 
     Project::all()->each(function (Project $project) {
         Storage::disk('public')->assertExists(array_filter([$project->desktop_image, $project->mobile_image, $project->before_image]));
+        Storage::disk('public')->assertExists(str_replace('.webp', '-800.webp', $project->desktop_image));
 
         foreach (['summary', 'industry', 'deliverables', 'solution'] as $field) {
             expect($project->text($field, 'lv'))->not->toBeNull()

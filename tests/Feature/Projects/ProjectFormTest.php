@@ -87,7 +87,7 @@ it('publishes a finished project after the others, with smaller WebP images', fu
         ->and($size($project->before_image))->toBe([1440, 900]);
 
     auth()->logout();
-    $this->get('/darbi/jauns-projekts')->assertOk()->assertSee($project->desktop_image);
+    $this->get('/darbi/jauns-projekts')->assertOk()->assertSee($project->previewUrl(1600));
 });
 
 it('does not publish an unfinished project', function (string $missing) {

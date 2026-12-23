@@ -22,7 +22,7 @@
                     </span>
                     <span class="block h-14 w-22 shrink-0 overflow-hidden rounded-md" style="background-color: {{ $project->color }}">
                         @if ($project->desktop_image)
-                            <img src="{{ $project->imageUrl('desktop') }}" alt="" loading="lazy" class="w-full" />
+                            <img src="{{ $project->previewUrl(800) }}" alt="" loading="lazy" class="w-full" />
                         @endif
                     </span>
                     <span class="flex min-w-0 flex-1 flex-col items-start gap-1 sm:flex-row sm:items-center sm:gap-4">

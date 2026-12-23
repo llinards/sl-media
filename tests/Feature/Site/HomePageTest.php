@@ -26,7 +26,7 @@ it('opens with a plain screenshot when the first project has no old version', fu
 
     $this->get('/')->assertOk()
         ->assertDontSee('data-before-after', false)
-        ->assertSee($project->imageUrl('desktop'));
+        ->assertSee($project->previewUrl(1600));
 });
 
 it('shows no project section when the opening project is the only one', function () {
