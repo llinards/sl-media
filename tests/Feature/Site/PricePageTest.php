@@ -48,3 +48,20 @@ it('has the same price text keys in both languages', function () {
 
     expect($keys('en'))->toEqualCanonicalizing($keys('lv'));
 });
+
+it('shows what every maintenance plan costs and includes', function (string $address, array $texts) {
+    $this->get($address)->assertSeeInOrder($texts);
+})->with([
+    'Latvian' => ['/cik-maksa-majaslapas-izveide', [
+        'Mājaslapas uzturēšana',
+        'Pamatpaka', '30 € mēnesī', '360 €', 'reizi nedēļā', '40 € stundā',
+        'Drošības paka', '150 € mēnesī', '15 % atlaide', 'katru dienu', '48 stundu', '30 € stundā',
+        'Viss iekļauts', '300–500 € mēnesī', '15 % atlaide', '24 stundu', '8 izstrādes stundas', '20 € stundā',
+    ]],
+    'English' => ['/en/website-prices', [
+        'Website maintenance',
+        'Basic plan', '€30 a month', '€360', 'once a week', '€40 an hour',
+        'Security plan', '€150 a month', '15% off', 'every day', '48 hours', '€30 an hour',
+        'All inclusive', '€300–500 a month', '15% off', '24 hours', '8 development hours', '€20 an hour',
+    ]],
+]);

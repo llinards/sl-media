@@ -37,5 +37,34 @@
 
     <x-site.feature-grid :heading="$content['factors']['heading']" :items="$content['factors']['items']" />
     <x-site.topic-list :heading="$content['running']['heading']" :items="$content['running']['items']" />
+
+    <section class="site-container pt-16 wide:pt-25">
+        <div class="grid gap-5 wide:grid-cols-[1fr_1.5fr] wide:gap-x-17.5">
+            <h2 class="text-heading text-balance">{{ $content['maintenance']['heading'] }}</h2>
+            <p class="max-w-[30em] text-xl/normal wide:pt-2">{{ $content['maintenance']['text'] }}</p>
+        </div>
+        {{-- Every plan spans the same five rows, so names, prices and hourly rates line up side by side. --}}
+        <div class="grid gap-x-14 gap-y-14 pt-10 wide:grid-cols-3 wide:grid-rows-[repeat(5,auto)] wide:gap-y-0 wide:pt-14">
+            @foreach ($content['maintenance']['plans'] as $plan)
+                <section class="grid content-start wide:row-span-5 wide:grid-rows-subgrid">
+                    <h3 class="border-t-4 border-ink pt-5 text-2xl/tight font-extrabold tracking-tight">{{ $plan['title'] }}</h3>
+                    <p class="mt-1.5 text-[2rem]/tight font-extrabold tracking-tight">{{ $plan['price'] }}</p>
+                    <p class="mt-2 text-soft">{{ $plan['note'] }}</p>
+                    <ul class="mt-6 grid content-start gap-2.5">
+                        @foreach ($plan['items'] as $item)
+                            <li class="relative pl-7">
+                                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="absolute top-1.5 left-0 size-4">
+                                    <path d="M2 9 L6 13 L14 3" />
+                                </svg>
+                                {{ $item }}
+                            </li>
+                        @endforeach
+                    </ul>
+                    <p class="mt-6 text-soft">{{ $content['maintenance']['extra'] }}: <b class="font-bold whitespace-nowrap text-ink">{{ $plan['hourly'] }}</b></p>
+                </section>
+            @endforeach
+        </div>
+    </section>
+
     <x-site.topic-list :heading="$content['questions']['heading']" :items="$content['questions']['items']" class="pb-16 wide:pb-25" />
 </x-layouts.main>

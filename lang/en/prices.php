@@ -27,12 +27,55 @@ return [
         ],
     ],
     'running' => [
-        'heading' => 'What you also pay after launch',
+        'heading' => 'What you pay after launch',
         'items' => [
             ['title' => 'Domain', 'text' => 'An address ending in .lv costs €12 plus VAT a year.'],
-            ['title' => 'Server', 'text' => 'This is where the website is kept, and the cost depends on its size. For a Shopify store, the server is already included in the subscription.'],
-            ['title' => 'Shopify subscription', 'text' => 'Only needed for an online shop. The basic plan costs around €30 a month.'],
+            ['title' => 'Hosting', 'text' => 'This is where the website is kept. You can buy it yourself or choose a maintenance plan that already includes it.'],
+            ['title' => 'Shopify subscription', 'text' => 'Only needed for an online shop. The basic plan costs around €30 a month, and hosting is already included.'],
             ['title' => 'Payment fees', 'text' => 'If clients pay online, the payment service keeps a small part. For example, Stripe takes 1.5% and €0.25 for a European card.'],
+        ],
+    ],
+    'maintenance' => [
+        'heading' => 'Website maintenance',
+        'text' => 'It’s optional, but it gives you peace of mind. You focus on your business, and we take care of the website. The plans don’t cover Shopify stores.',
+        'extra' => 'Work outside the plan',
+        'plans' => [
+            [
+                'title' => 'Basic plan',
+                'price' => '€30 a month',
+                'note' => 'Paid for the whole year at once, €360.',
+                'items' => [
+                    'Hosting',
+                    'Emails sent from the website',
+                    'A backup once a week',
+                ],
+                'hourly' => '€40 an hour',
+            ],
+            [
+                'title' => 'Security plan',
+                'price' => '€150 a month',
+                'note' => '15% off if you pay for the whole year at once.',
+                'items' => [
+                    'Everything in the Basic plan',
+                    'A backup every day',
+                    'We monitor the website and fix problems',
+                    'Content changes within 48 hours, at the hourly rate',
+                ],
+                'hourly' => '€30 an hour',
+            ],
+            [
+                'title' => 'All inclusive',
+                'price' => '€300–500 a month',
+                'note' => 'Depends on the size of the website. 15% off if you pay for the whole year at once.',
+                'items' => [
+                    'Everything in the Security plan',
+                    'Content changes within 24 hours, at no extra cost',
+                    '8 development hours a month for new sections and features',
+                    'Help with other technical questions',
+                    'Your work comes first',
+                ],
+                'hourly' => '€20 an hour',
+            ],
         ],
     ],
     'questions' => [

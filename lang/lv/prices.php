@@ -27,12 +27,55 @@ return [
         ],
     ],
     'running' => [
-        'heading' => 'Kas jāmaksā arī pēc palaišanas',
+        'heading' => 'Kas jāmaksā pēc palaišanas',
         'items' => [
             ['title' => 'Domēns', 'text' => 'Adrese ar .lv galotni maksā 12 € un PVN gadā.'],
-            ['title' => 'Serveris', 'text' => 'Tā ir vieta, kur lapa glabājas, un maksa atkarīga no lapas lieluma. Shopify veikalam serveris jau iekļauts abonementā.'],
-            ['title' => 'Shopify abonements', 'text' => 'Vajadzīgs tikai interneta veikalam. Pamata plāns maksā ap 30 € mēnesī.'],
+            ['title' => 'Hostings', 'text' => 'Tā ir vieta, kur lapa glabājas. Varat to pirkt paši vai izvēlēties uzturēšanas paku, kurā hostings jau iekļauts.'],
+            ['title' => 'Shopify abonements', 'text' => 'Vajadzīgs tikai interneta veikalam. Pamata plāns maksā ap 30 € mēnesī, un hostings tajā jau ir iekļauts.'],
             ['title' => 'Maksājumu komisija', 'text' => 'Ja klienti maksā tiešsaistē, daļu ietur maksājumu pakalpojums. Piemēram, Stripe par Eiropas karti ietur 1,5 % un 0,25 €.'],
+        ],
+    ],
+    'maintenance' => [
+        'heading' => 'Mājaslapas uzturēšana',
+        'text' => 'Tā nav obligāta, bet ar to ir mierīgāk. Jūs nodarbojaties ar savu uzņēmumu, un par mājaslapu rūpējamies mēs. Pakas neattiecas uz Shopify veikaliem.',
+        'extra' => 'Darbi ārpus plāna',
+        'plans' => [
+            [
+                'title' => 'Pamatpaka',
+                'price' => '30 € mēnesī',
+                'note' => 'Maksājums uzreiz par gadu, 360 €.',
+                'items' => [
+                    'Hostings',
+                    'E-pastu sūtīšana no mājaslapas',
+                    'Rezerves kopija reizi nedēļā',
+                ],
+                'hourly' => '40 € stundā',
+            ],
+            [
+                'title' => 'Drošības paka',
+                'price' => '150 € mēnesī',
+                'note' => 'Maksājot uzreiz par gadu, 15 % atlaide.',
+                'items' => [
+                    'Viss, kas Pamatpakā',
+                    'Rezerves kopija katru dienu',
+                    'Uzraugām lapu un novēršam problēmas',
+                    'Satura izmaiņas 48 stundu laikā, par stundas likmi',
+                ],
+                'hourly' => '30 € stundā',
+            ],
+            [
+                'title' => 'Viss iekļauts',
+                'price' => '300–500 € mēnesī',
+                'note' => 'Atkarībā no lapas apjoma. Maksājot uzreiz par gadu, 15 % atlaide.',
+                'items' => [
+                    'Viss, kas Drošības pakā',
+                    'Satura izmaiņas 24 stundu laikā, bez papildu maksas',
+                    '8 izstrādes stundas mēnesī jaunām sadaļām un funkcijām',
+                    'Palīdzība citos tehniskos jautājumos',
+                    'Jūsu darbus veicam pirmos',
+                ],
+                'hourly' => '20 € stundā',
+            ],
         ],
     ],
     'questions' => [
