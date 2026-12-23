@@ -49,18 +49,5 @@
         </section>
     @endif
 
-    <section id="services" class="site-container grid gap-6.5 py-19 wide:grid-cols-[1fr_1.5fr] wide:gap-17.5 wide:py-30">
-        <div>
-            <h2 class="text-heading text-balance">{{ __('site.services.heading') }}</h2>
-            <p class="mt-5.5 max-w-[22em] text-soft">{{ __('site.services.text') }}</p>
-        </div>
-        <dl class="border-t border-line">
-            @foreach (__('site.services.items') as $service)
-                <div class="grid gap-1 border-b border-line py-6.5 wide:grid-cols-[1fr_1.35fr] wide:gap-7">
-                    <dt class="text-[1.375rem]/[1.25] font-bold tracking-[-0.01em]">{{ $service['title'] }}</dt>
-                    <dd class="text-soft">{{ $service['text'] }}</dd>
-                </div>
-            @endforeach
-        </dl>
-    </section>
+    <x-site.services />
 </x-layouts.main>
