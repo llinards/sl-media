@@ -16,7 +16,7 @@ class SitemapController extends Controller
      */
     public function __invoke(): Response
     {
-        $services = array_map(fn (string $service): string => "services.{$service}", array_keys(config('site.services')));
+        $services = array_map(fn (string $service): string => "services.{$service}", config('site.services'));
 
         $pages = collect(['home', 'projects.index', ...$services, 'prices', 'about', 'privacy'])
             ->reject(fn (string $name): bool => $name === 'about' && ! config('site.about_published'))

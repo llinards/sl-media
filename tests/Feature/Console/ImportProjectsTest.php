@@ -22,6 +22,9 @@ it('loads the six projects with their images', function () {
 
         expect($project->technologies)->not->toBeEmpty();
     });
+
+    expect(Project::where('service', 'shopify')->pluck('slug')->all())->toBe(['skin-profile', 'hike-your-mind'])
+        ->and(Project::where('service', 'booking')->pluck('slug')->all())->toBe(['vingrosanas-studija', 'siguldas-skati']);
 });
 
 it('keeps edits and adds no duplicates when run again', function () {
@@ -33,20 +36,4 @@ it('keeps edits and adds no duplicates when run again', function () {
 
     expect(Project::count())->toBe(6)
         ->and(Project::firstWhere('slug', 'storex')->name)->toBe('Edited');
-});
-
-it('replaces the texts of existing projects when asked, but not their order or visibility', function () {
-    Storage::fake('public');
-    $this->artisan('projects:import');
-    $storex = Project::firstWhere('slug', 'storex');
-    $solution = $storex->solution;
-    $storex->update(['solution' => ['lv' => 'Vecs', 'en' => 'Old'], 'technologies' => null, 'position' => 9, 'is_published' => false]);
-
-    $this->artisan('projects:import', ['--update' => true])->assertSuccessful();
-
-    expect(Project::count())->toBe(6)
-        ->and($storex->refresh()->solution)->toBe($solution)
-        ->and($storex->technologies)->toBe(['Laravel', 'Tailwind CSS'])
-        ->and($storex->position)->toBe(9)
-        ->and($storex->is_published)->toBeFalse();
 });

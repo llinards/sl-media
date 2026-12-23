@@ -21,9 +21,9 @@ it('shows every service page in both languages', function (string $lang, string 
 ]);
 
 it('shows only the published projects that belong to the service', function () {
-    Project::factory()->create(['slug' => 'vingrosanas-studija', 'name' => 'Studija']);
-    Project::factory()->unpublished()->create(['slug' => 'siguldas-skati', 'name' => 'Melnraksts']);
-    Project::factory()->create(['slug' => 'cits', 'name' => 'Cits projekts']);
+    Project::factory()->create(['slug' => 'vingrosanas-studija', 'name' => 'Studija', 'service' => 'booking']);
+    Project::factory()->unpublished()->create(['name' => 'Melnraksts', 'service' => 'booking']);
+    Project::factory()->create(['name' => 'Cits projekts', 'service' => 'shopify']);
 
     $this->get('/rezervaciju-sistemu-izstrade')
         ->assertSee('data-project="vingrosanas-studija"', false)
@@ -37,7 +37,7 @@ it('hides the projects section when there is nothing to show', function () {
 
 it('links to the service from the footer and from its projects', function () {
     $link = 'href="'.url('/rezervaciju-sistemu-izstrade').'"';
-    Project::factory()->create(['slug' => 'vingrosanas-studija']);
+    Project::factory()->create(['slug' => 'vingrosanas-studija', 'service' => 'booking']);
     Project::factory()->create(['slug' => 'cits']);
 
     expect(substr_count($this->get('/darbi/vingrosanas-studija')->getContent(), $link))->toBe(2)

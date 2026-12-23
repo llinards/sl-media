@@ -16,7 +16,7 @@ class ServiceController extends Controller
         return view('site.service', [
             'service' => $service,
             'content' => __("services.{$service}", Prices::all()),
-            'projects' => Project::published()->whereIn('slug', config("site.services.{$service}.projects"))->get(),
+            'projects' => Project::published()->where('service', $service)->get(),
         ]);
     }
 }

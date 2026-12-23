@@ -24,6 +24,7 @@ class Project extends Model
         return [
             'position' => 'integer',
             'is_published' => 'boolean',
+            'published_at' => 'datetime',
             'summary' => 'array',
             'industry' => 'array',
             'deliverables' => 'array',
@@ -47,7 +48,18 @@ class Project extends Model
     #[Scope]
     protected function published(Builder $query): void
     {
-        $query->where('is_published', true)->orderBy('position')->orderBy('id');
+        $query->where('is_published', true)->ordered();
+    }
+
+    /**
+     * Sort the projects the way the site shows them.
+     *
+     * @param  Builder<self>  $query
+     */
+    #[Scope]
+    protected function ordered(Builder $query): void
+    {
+        $query->orderBy('position')->orderBy('id');
     }
 
     /**

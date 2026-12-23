@@ -26,8 +26,10 @@ class ProjectFactory extends Factory
             'name' => $name,
             'url' => "https://{$slug}.lv",
             'color' => fake()->randomElement(['#63382a', '#9c5524', '#2f6787', '#2c3a22']),
+            'service' => null,
             'position' => 0,
             'is_published' => true,
+            'published_at' => now(),
             'summary' => $this->translated(),
             'industry' => $this->translated(),
             'deliverables' => $this->translated(),
@@ -43,7 +45,7 @@ class ProjectFactory extends Factory
 
     public function unpublished(): static
     {
-        return $this->state(['is_published' => false]);
+        return $this->state(['is_published' => false, 'published_at' => null]);
     }
 
     public function withoutOptionalContent(): static

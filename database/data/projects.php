@@ -6,6 +6,7 @@ return [
         'name' => 'Skin Profile',
         'url' => 'https://skinprofile.lv',
         'color' => '#63382a',
+        'service' => 'shopify',
         'summary' => [
             'lv' => 'Dermatoloģijas un estētiskās medicīnas centrs Siguldā. Pakalpojumi un interneta veikals vienā lapā.',
             'en' => 'A dermatology and aesthetic medicine centre in Sigulda. Services and an online shop on one website.',
@@ -23,6 +24,7 @@ return [
         'name' => 'Hike Your Mind',
         'url' => 'https://hikeyourmind.com',
         'color' => '#9c5524',
+        'service' => 'shopify',
         'summary' => [
             'lv' => 'Pārgājieni Latvijā, Itālijā un Portugālē. Maršruti un veikals latviešu un angļu valodā.',
             'en' => 'Hikes in Latvia, Italy and Portugal. Routes and a shop in Latvian and English.',
@@ -40,6 +42,7 @@ return [
         'name' => 'Vingrošanas Studija',
         'url' => 'https://vingrosanasstudija.lv',
         'color' => '#2f6787',
+        'service' => 'booking',
         'summary' => [
             'lv' => 'Vingrošanas nodarbības Siguldā ar īpaši studijai izstrādātu rezervāciju un apmaksas sistēmu.',
             'en' => 'Fitness classes in Sigulda with a booking and payment system built for the studio.',
@@ -57,6 +60,7 @@ return [
         'name' => 'Siguldas Skati',
         'url' => 'https://siguldasskati.lv',
         'color' => '#2c3a22',
+        'service' => 'booking',
         'summary' => [
             'lv' => 'Dizaina brīvdienu mājas Siguldā ar rezervāciju un apmaksu tiešsaistē.',
             'en' => 'Design holiday houses in Sigulda with online booking and payment.',
@@ -74,6 +78,7 @@ return [
         'name' => 'Modern House',
         'url' => 'https://modern-house.lv',
         'color' => '#24507f',
+        'service' => null,
         'summary' => [
             'lv' => 'Moduļu un koka karkasa māju ražotājs. Māju katalogs četrās valodās.',
             'en' => 'A manufacturer of modular and timber-frame houses. A house catalogue in four languages.',
@@ -91,6 +96,7 @@ return [
         'name' => 'Storex',
         'url' => 'https://storex.lv',
         'color' => '#b81c24',
+        'service' => null,
         'summary' => [
             'lv' => 'Tenta angāri uzņēmumiem. Produktu katalogs četrās valodās.',
             'en' => 'Fabric hangars for businesses. A product catalogue in four languages.',

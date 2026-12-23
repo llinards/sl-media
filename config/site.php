@@ -38,14 +38,12 @@ return [
     |--------------------------------------------------------------------------
     |
     | Every service has a page with its own address in routes/web.php and its
-    | texts in lang/{lv,en}/services.php. The projects are shown as proof.
+    | texts in lang/{lv,en}/services.php. The projects that belong to it are
+    | shown as proof, and are chosen in the project's form.
     |
     */
 
-    'services' => [
-        'shopify' => ['projects' => ['skin-profile', 'hike-your-mind']],
-        'booking' => ['projects' => ['vingrosanas-studija', 'siguldas-skati']],
-    ],
+    'services' => ['shopify', 'booking'],
 
     /*
     |--------------------------------------------------------------------------

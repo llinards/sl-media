@@ -21,7 +21,7 @@
                 @foreach ($content['offers']['items'] as $offer => $item)
                     <div class="grid gap-x-17.5 gap-y-3 wide:grid-cols-[1fr_1.5fr] wide:items-baseline">
                         <dt class="order-2 text-subheading text-balance">
-                            @if (config()->has("site.services.{$offer}"))
+                            @if (in_array($offer, config('site.services'), true))
                                 <a href="{{ LocalizedUrl::to("services.{$offer}") }}" class="underline decoration-2 underline-offset-6">{{ $item['title'] }}</a>
                             @else
                                 {{ $item['title'] }}

@@ -2,7 +2,7 @@
 @use('App\Support\StructuredData')
 
 <x-layouts.main
-    :title="$project->text('deliverables').': '.$project->name"
+    :title="collect([$project->text('deliverables'), $project->name])->filter()->implode(': ')"
     :description="$project->text('summary')"
     :color="$project->color"
     :structured-data="StructuredData::breadcrumbs([
@@ -28,20 +28,23 @@
                 class="project-frame rounded-xl bg-mist shadow-[0_26px_70px_rgba(0,0,0,0.28)]"
                 style="view-transition-name: shot-{{ $project->slug }}"
             >
-                <img
-                    src="{{ $project->imageUrl('desktop') }}"
-                    alt="{{ __('site.projects.image_alt', ['name' => $project->name]) }}"
-                    fetchpriority="high"
-                    class="w-full"
-                />
+                {{-- Only a draft can be without its image. --}}
+                @if ($project->desktop_image)
+                    <img
+                        src="{{ $project->imageUrl('desktop') }}"
+                        alt="{{ __('site.projects.image_alt', ['name' => $project->name]) }}"
+                        fetchpriority="high"
+                        class="w-full"
+                    />
+                @endif
             </div>
             <dl class="grid grid-cols-2 gap-8 pt-11 wide:grid-cols-4">
                 @foreach (['industry', 'deliverables'] as $fact)
                     <div>
                         <dt class="text-base text-soft">{{ __("site.projects.{$fact}") }}</dt>
                         <dd class="mt-0.5 text-[1.1875rem]/[1.35] font-bold">
-                            @if ($fact === 'deliverables' && $service)
-                                <a href="{{ LocalizedUrl::to("services.{$service}") }}" class="underline underline-offset-4">{{ $project->text($fact) }}</a>
+                            @if ($fact === 'deliverables' && $project->service)
+                                <a href="{{ LocalizedUrl::to("services.{$project->service}") }}" class="underline underline-offset-4">{{ $project->text($fact) }}</a>
                             @else
                                 {{ $project->text($fact) }}
                             @endif
@@ -60,7 +63,7 @@
         <x-site.project-story :heading="__('site.projects.challenge')" :text="$project->text('challenge')" />
         <x-site.project-story :heading="__('site.projects.solution')" :text="$project->text('solution')" />
 
-        @if ($project->before_image)
+        @if ($project->desktop_image && $project->before_image)
             <section class="site-container pt-16 wide:pt-27.5">
                 <h2 class="mb-8.5 text-heading">{{ __('site.projects.comparison') }}</h2>
                 <x-site.before-after :$project />

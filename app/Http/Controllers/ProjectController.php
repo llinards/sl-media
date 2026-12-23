@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Project;
 use Illuminate\Contracts\View\View;
+use Illuminate\Http\Request;
 
 class ProjectController extends Controller
 {
@@ -18,19 +19,15 @@ class ProjectController extends Controller
     }
 
     /**
-     * Show one published project.
+     * Show one published project. Logged-in users can also look at drafts.
      */
-    public function show(Project $project): View
+    public function show(Request $request, Project $project): View
     {
-        abort_unless($project->is_published, 404);
+        abort_unless($project->is_published || $request->user() !== null, 404);
 
         return view('site.projects.show', [
             'project' => $project,
             'nextProject' => $project->next(),
-            'service' => array_find_key(
-                config('site.services'),
-                fn (array $service): bool => in_array($project->slug, $service['projects'], true),
-            ),
         ]);
     }
 }

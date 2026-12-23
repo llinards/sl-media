@@ -4,7 +4,7 @@
     <div class="site-container pb-11">
         <div class="flex flex-wrap justify-between gap-x-7.5 gap-y-2.5 pb-6">
             <nav aria-label="{{ __('site.nav.services') }}" class="flex flex-wrap gap-x-7.5 gap-y-2.5">
-                @foreach (array_keys(config('site.services')) as $service)
+                @foreach (config('site.services') as $service)
                     <a href="{{ LocalizedUrl::to("services.{$service}") }}" class="underline-offset-4 hover:underline">{{ __("services.{$service}.name") }}</a>
                 @endforeach
             </nav>
