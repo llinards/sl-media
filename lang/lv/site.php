@@ -36,7 +36,7 @@ return [
         'image_alt' => 'Mājaslapa „:name”',
         'visit' => 'Apmeklēt :host',
         'industry' => 'Nozare',
-        'deliverables' => 'Ko izstrādājām',
+        'deliverables' => 'Projekta veids',
         'technologies' => 'Tehnoloģijas',
         'challenge' => 'Kas bija jārisina',
         'solution' => 'Ko izveidojām',

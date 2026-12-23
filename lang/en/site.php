@@ -36,7 +36,7 @@ return [
         'image_alt' => ':name website',
         'visit' => 'Visit :host',
         'industry' => 'Industry',
-        'deliverables' => 'What we built',
+        'deliverables' => 'Project type',
         'technologies' => 'Technologies',
         'challenge' => 'What needed solving',
         'solution' => 'Our solution',
