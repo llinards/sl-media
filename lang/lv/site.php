@@ -17,7 +17,7 @@ return [
         'description' => 'Mājaslapu un interneta veikalu izstrāde uzņēmumiem Latvijā. Apskatiet mūsu darbus un bez maksas uzziniet, ko uzlabot savā mājaslapā.',
         'heading' => 'Jūsu uzņēmums ir izaudzis. Mājaslapa vēl nē.',
         'cta' => 'Pastāstiet par savu lapu',
-        'work' => 'Uzņēmumi, kuru lapas jau ir jaunas',
+        'work' => 'Mūsu izstrādātās mājaslapas',
         'all_projects' => 'Visi darbi',
     ],
     'services' => [
