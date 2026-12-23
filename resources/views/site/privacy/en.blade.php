@@ -1,4 +1,4 @@
-{{-- A translation of lv.blade.php. The notes about what is still unknown are there. --}}
+{{-- A translation of lv.blade.php. --}}
 <x-layouts.main title="Privacy policy" description="What data S&L Media collects on this website, why, and what your rights are.">
     <x-site.article title="Privacy policy">
         <p>This page explains what data we collect on this website, why we need it and what your rights are.</p>
@@ -12,12 +12,14 @@
         <h2>What we collect</h2>
         <p>The request form sends us what you type into it: a website address, an email address and a message. Only the email address is required.</p>
         <p>To keep the website secure, the server also stores your IP address and browser type during your visit.</p>
+        <p>To monitor how the website runs, we use a service called Laravel Nightwatch, which receives technical data about visits, including the IP address.</p>
 
         <h2>Why we need it</h2>
         <p>We use the data in your request only to answer you. We do this with your consent, which you give by sending the form.</p>
 
         <h2>Where it is stored</h2>
         <p>Your request is saved on this website’s server and sent to us by email.</p>
+        <p>We keep your request for as long as we need to answer you and agree on the work, or until you ask us to delete it.</p>
 
         <h2>Cookies</h2>
         <p>
