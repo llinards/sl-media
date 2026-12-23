@@ -15,7 +15,7 @@ return [
     'home' => [
         'title' => 'Mājaslapu izstrāde uzņēmumiem',
         'description' => 'Izstrādājam jaunas mājaslapas un interneta veikalus uzņēmumiem, kuriem vecā lapa vairs neder.',
-        'heading' => 'Jūsu uzņēmums ir izaudzis. Mājaslapa vēl ne.',
+        'heading' => 'Jūsu uzņēmums ir izaudzis. Mājaslapa vēl nē.',
         'lead' => 'Izstrādājam jaunas mājaslapas un interneta veikalus uzņēmumiem, kuriem vecā lapa vairs neder.',
         'cta' => 'Pastāstiet par savu lapu',
         'work' => 'Uzņēmumi, kuru lapas jau ir jaunas',

@@ -66,7 +66,7 @@ Reference mockups, on Linards' machine only, in `.superpowers/brainstorm/22622-1
 ### Home, top to bottom
 
 1. **Header:** logo, Darbi, Pakalpojumi, Par mums, LV / EN, contact button.
-2. **Opening:** "Jūsu uzņēmums ir izaudzis. Mājaslapa vēl ne." with one supporting sentence, the contact button and the before/after slider for the first project.
+2. **Opening:** "Jūsu uzņēmums ir izaudzis. Mājaslapa vēl nē." with one supporting sentence, the contact button and the before/after slider for the first project.
 3. **Projects:** blocks in each client's colour. The second project is full width, the rest go in pairs, and an unpaired last one is full width. At most six projects appear on the homepage. A link to all projects shows when there are more.
 4. **Services:** "Viss jūsu mājaslapai vienuviet". It lists business websites, online shops, bookings and sign-ups, and multilingual sites.
 5. **Contact:** "Kāda ir jūsu mājaslapa tagad?" with the free review form and phone number.

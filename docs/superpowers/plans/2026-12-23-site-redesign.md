@@ -450,7 +450,7 @@ it('never mentions the design partner', function (string $url) {
 
 - [ ] **Step 2: Run** `php artisan test --compact --filter=StaticPagesTest`. Expected: FAIL.
 - [ ] **Step 3: Implement the pages.** The about page has a title only, until Linards sends the text. The privacy draft covers: who runs the site (from `config/site.php`), what the form collects, that it is used only to answer the enquiry, that it is stored on the site's server and sent by email, which cookies the site sets (check the actual response), how to ask for deletion, and the right to complain to Datu valsts inspekcija. Where a fact isn't known, such as how long enquiries are kept, leave a Blade comment and list it for Linards; don't guess.
-- [ ] **Step 4: Make `og-image.jpg`,** 1200×630: the logo and "Jūsu uzņēmums ir izaudzis. Mājaslapa vēl ne." in black on white.
+- [ ] **Step 4: Make `og-image.jpg`,** 1200×630: the logo and "Jūsu uzņēmums ir izaudzis. Mājaslapa vēl nē." in black on white.
 - [ ] **Step 5: Clean up.** Remove the `animate.css` import from `app.js`. Leave the package in `package.json`, and tell Linards it can be uninstalled.
 - [ ] **Step 6: Run** `vendor/bin/pint --dirty --format agent && npm run build && php artisan test --compact`. Expected: all pass.
 - [ ] **Step 7: Check in a real browser** on `https://sl-media.test`, for the homepage, Darbi, one project and the 404, in both languages, at 360, 768 and 1440px. Look for sideways scrolling, clipped text and wrong Latvian letters. Check Safari and Firefox too, if they are installed. Use the slider and form with the keyboard only, then repeat with reduced motion and with JavaScript off. Send one real test enquiry. Compare with the mockups and fix differences.
