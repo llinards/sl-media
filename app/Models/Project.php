@@ -1,0 +1,90 @@
+<?php
+
+namespace App\Models;
+
+use Database\Factories\ProjectFactory;
+use Illuminate\Database\Eloquent\Attributes\Scope;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Str;
+
+class Project extends Model
+{
+    /** @use HasFactory<ProjectFactory> */
+    use HasFactory;
+
+    /**
+     * Get the attributes that should be cast.
+     *
+     * @return array<string, string>
+     */
+    protected function casts(): array
+    {
+        return [
+            'position' => 'integer',
+            'is_published' => 'boolean',
+            'summary' => 'array',
+            'industry' => 'array',
+            'deliverables' => 'array',
+            'solution' => 'array',
+            'challenge' => 'array',
+            'outcome' => 'array',
+        ];
+    }
+
+    public function getRouteKeyName(): string
+    {
+        return 'slug';
+    }
+
+    /**
+     * Limit the query to published projects, in the order they are shown.
+     *
+     * @param  Builder<self>  $query
+     */
+    #[Scope]
+    protected function published(Builder $query): void
+    {
+        $query->where('is_published', true)->orderBy('position')->orderBy('id');
+    }
+
+    /**
+     * Get a translated text in the given language, or in the current one.
+     */
+    public function text(string $field, ?string $locale = null): ?string
+    {
+        $text = data_get($this->getAttribute($field), $locale ?? app()->getLocale());
+
+        return blank($text) ? null : $text;
+    }
+
+    /**
+     * Get the address of the "desktop", "mobile" or "before" image.
+     */
+    public function imageUrl(string $variant): ?string
+    {
+        $path = $this->getAttribute("{$variant}_image");
+
+        return $path === null ? null : asset("storage/{$path}");
+    }
+
+    /**
+     * Get the domain of the live site, as people would write it.
+     */
+    public function host(): string
+    {
+        return Str::chopStart((string) parse_url($this->url, PHP_URL_HOST), 'www.');
+    }
+
+    /**
+     * Get the published project shown after this one, starting over after the last.
+     */
+    public function next(): ?self
+    {
+        $others = self::query()->published()->whereKeyNot($this->getKey());
+
+        return $others->clone()->whereRowValues(['position', 'id'], '>', [$this->position, $this->getKey()])->first()
+            ?? $others->first();
+    }
+}
