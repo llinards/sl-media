@@ -1,4 +1,3 @@
-{{-- Not named here: the company that sends the enquiry emails. --}}
 <x-layouts.main title="Privātuma politika" description="Kādus datus S&L Media vāc šajā mājaslapā, kāpēc, un kādas ir jūsu tiesības.">
     <x-site.article title="Privātuma politika">
         <p>Šeit aprakstīts, kādus datus vācam šajā mājaslapā, kāpēc tas vajadzīgs un kādas ir jūsu tiesības.</p>
@@ -19,8 +18,8 @@
         <p>Pieteikuma datus izmantojam tikai, lai jums atbildētu. To darām ar jūsu piekrišanu, ko dodat, nosūtot formu.</p>
 
         <h2>Kur dati glabājas</h2>
-        <p>Pieteikums tiek saglabāts šīs mājaslapas serverī un nosūtīts mums e-pastā. Serveri nodrošina „DigitalOcean”, bet mūsu e-pastu – „Google”.</p>
-        <p>„DigitalOcean”, „Google” un „Laravel” ir ASV uzņēmumi, tāpēc daļa datu var tikt apstrādāta ārpus Eiropas Savienības.</p>
+        <p>Pieteikums tiek saglabāts šīs mājaslapas serverī un nosūtīts mums e-pastā. Serveri nodrošina „DigitalOcean”, e-pastus izsūta „Mailtrap”, un mūsu pastkasti uztur „Google”.</p>
+        <p>„DigitalOcean”, „Mailtrap”, „Google” un „Laravel” ir ASV uzņēmumi, tāpēc daļa datu var tikt apstrādāta ārpus Eiropas Savienības.</p>
         <p>Pieteikumu glabājam tik ilgi, cik vajadzīgs, lai jums atbildētu un vienotos par darbu, vai līdz lūdzat to dzēst.</p>
 
         <h2>Sīkdatnes</h2>
