@@ -50,6 +50,7 @@
         <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}" />
 
         @fonts('site')
+        @livewireStyles
         @vite(['resources/css/app.css', 'resources/css/motion.css', 'resources/js/app.js'])
     </head>
     <body class="site font-site flex min-h-screen flex-col bg-white text-lg/normal text-ink antialiased">
@@ -62,6 +63,10 @@
         <main id="content" class="flex-1">
             {{ $slot }}
         </main>
+        <x-site.contact />
         <x-site.footer />
+
+        {{-- Livewire adds its script by itself only to pages that exist, and the form is on the 404 page too. --}}
+        @livewireScripts
     </body>
 </html>
