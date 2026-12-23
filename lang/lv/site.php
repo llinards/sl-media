@@ -21,8 +21,8 @@ return [
         'all_projects' => 'Visi darbi',
     ],
     'services' => [
-        'heading' => 'Viss jūsu mājaslapai vienuviet',
-        'text' => 'No pirmās sarunas līdz gatavai lapai. Jums nav jāmeklē vairāki uzņēmumi.',
+        'heading' => 'Ko varam izveidot jūsu uzņēmumam',
+        'text' => 'Pastāstiet, kas jums vajadzīgs, un mēs parūpēsimies par pārējo, no idejas līdz gatavai mājaslapai.',
         'items' => [
             ['title' => 'Mājaslapas uzņēmumiem', 'text' => 'Individuāli izstrādāta lapa, nevis gatava sagatave ar jūsu logotipu.'],
             ['title' => 'Interneta veikali', 'text' => 'Shopify veikals ar dizainu, kas veidots tieši jūsu zīmolam.'],

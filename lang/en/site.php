@@ -21,8 +21,8 @@ return [
         'all_projects' => 'All projects',
     ],
     'services' => [
-        'heading' => 'Everything your website needs, in one place',
-        'text' => 'From the first conversation to the finished website. You don’t need to look for several companies.',
+        'heading' => 'What we can build for your business',
+        'text' => 'Tell us what you need and we’ll take care of the rest, from the first idea to the finished website.',
         'items' => [
             ['title' => 'Business websites', 'text' => 'Built individually for you, not a ready-made template with your logo.'],
             ['title' => 'Online shops', 'text' => 'A Shopify store with a design made for your brand.'],
