@@ -3,17 +3,21 @@
 use App\Models\Project;
 use Illuminate\Support\Arr;
 
-it('shows the booking system page in both languages', function (string $address, string $lang, string $heading) {
+it('shows every service page in both languages', function (string $lang, string $heading, string $latvian, string $english) {
+    $address = $lang === 'lv' ? $latvian : $english;
+
     $this->get($address)
         ->assertOk()
         ->assertSee('<html lang="'.$lang.'"', false)
         ->assertSeeInOrder(['<h1', $heading, '</h1>'], false)
         ->assertSee('<link rel="canonical" href="'.url($address).'"', false)
-        ->assertSee('hreflang="lv" href="'.url('/rezervaciju-sistemu-izstrade').'"', false)
-        ->assertSee('hreflang="en" href="'.url('/en/booking-system-development').'"', false);
+        ->assertSee('hreflang="lv" href="'.url($latvian).'"', false)
+        ->assertSee('hreflang="en" href="'.url($english).'"', false);
 })->with([
-    'Latvian' => ['/rezervaciju-sistemu-izstrade', 'lv', 'Rezervāciju sistēmu izstrāde'],
-    'English' => ['/en/booking-system-development', 'en', 'Booking system development'],
+    'Shopify stores in Latvian' => ['lv', 'Shopify veikalu izstrāde', '/shopify-veikalu-izstrade', '/en/shopify-store-development'],
+    'Shopify stores in English' => ['en', 'Shopify store development', '/shopify-veikalu-izstrade', '/en/shopify-store-development'],
+    'booking systems in Latvian' => ['lv', 'Rezervāciju sistēmu izstrāde', '/rezervaciju-sistemu-izstrade', '/en/booking-system-development'],
+    'booking systems in English' => ['en', 'Booking system development', '/rezervaciju-sistemu-izstrade', '/en/booking-system-development'],
 ]);
 
 it('shows only the published projects that belong to the service', function () {

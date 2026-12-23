@@ -1,6 +1,47 @@
 <?php
 
 return [
+    'shopify' => [
+        'name' => 'Shopify store development',
+        'title' => 'Shopify store development in Latvia',
+        'description' => 'We build Shopify stores with a design made for your brand. See two stores we have built and tell us about yours.',
+        'lead' => 'An online shop with a design made for your brand, and simple enough for you to run yourself.',
+        'cta' => 'Tell us about your shop',
+        'projects' => 'Stores we have built',
+        'reason' => [
+            'heading' => 'Why Shopify',
+            'text' => "Shopify takes care of servers, updates and secure payments. You take care of products, orders and customers.\n\nIt isn’t right for everyone. Shopify has a monthly fee, and a very unusual ordering process is better served by a system built for it. If that is your case, we will tell you so.",
+        ],
+        'features' => [
+            'heading' => 'What your store can have',
+            'items' => [
+                ['title' => 'Your own design', 'text' => 'We build the store theme for your brand instead of recolouring a ready-made template.'],
+                ['title' => 'Familiar payments', 'text' => 'Shoppers can pay by card or through their own online bank.'],
+                ['title' => 'Parcel locker delivery', 'text' => 'Omniva and DPD parcel lockers can be added to the store.'],
+                ['title' => 'You manage the products', 'text' => 'You change products, prices and discounts in the Shopify admin, without a developer.'],
+                ['title' => 'Several languages', 'text' => 'Both stores we have built are in Latvian and English.'],
+                ['title' => 'Shop and website together', 'text' => 'Your services, your story and your products can live on one website.'],
+            ],
+        ],
+        'steps' => [
+            'heading' => 'How we build it',
+            'items' => [
+                ['title' => 'Conversation', 'text' => 'You tell us what you sell, to whom, and how you do it today.'],
+                ['title' => 'Offer', 'text' => 'You get a description of what the store will have, and the price.'],
+                ['title' => 'Development', 'text' => 'You can see and try the store while it is still being built.'],
+                ['title' => 'Launch', 'text' => 'We show you how to add products and handle orders, and help afterwards too.'],
+            ],
+        ],
+        'questions' => [
+            'heading' => 'Common questions',
+            'items' => [
+                ['title' => 'How much does a Shopify store cost?', 'text' => 'It depends on the design, the number of products, and which payment and delivery methods you need. Tell us what you sell, and you will know the price before we start.'],
+                ['title' => 'Do we pay for Shopify itself separately?', 'text' => 'Yes. Shopify is a monthly subscription that you pay directly to Shopify. The amount depends on the plan, and we will help you choose one that doesn’t charge you for things you don’t need.'],
+                ['title' => 'Shopify or WooCommerce?', 'text' => 'Shopify is easier to maintain, because you don’t have to think about the server and updates. WooCommerce has no required monthly subscription, but the server, updates and security are up to you. We build Shopify stores.'],
+                ['title' => 'Can you move the shop we already have?', 'text' => 'Usually, yes. Send us the address, and we will tell you what can be moved and what is better built from scratch.'],
+            ],
+        ],
+    ],
     'booking' => [
         'name' => 'Booking system development',
         'title' => 'Booking system development for websites',

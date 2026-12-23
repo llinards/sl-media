@@ -43,6 +43,7 @@ return [
     */
 
     'services' => [
+        'shopify' => ['projects' => ['skin-profile', 'hike-your-mind']],
         'booking' => ['projects' => ['vingrosanas-studija', 'siguldas-skati']],
     ],
 

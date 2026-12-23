@@ -51,6 +51,7 @@ Route::middleware('locale:en')->prefix('en')->name('en.')->group(function () use
     Route::get('/', HomeController::class)->name('home');
     Route::get('work', [ProjectController::class, 'index'])->name('projects.index');
     Route::get('work/{project}', [ProjectController::class, 'show'])->name('projects.show');
+    Route::get('shopify-store-development', ServiceController::class)->defaults('service', 'shopify')->name('services.shopify');
     Route::get('booking-system-development', ServiceController::class)->defaults('service', 'booking')->name('services.booking');
     Route::get('about', $showAboutPage)->name('about');
     Route::view('privacy-policy', 'site.privacy.en')->name('privacy');
@@ -62,6 +63,7 @@ Route::middleware('locale:lv')->group(function () use ($showAboutPage) {
     Route::get('/', HomeController::class)->name('home');
     Route::get('darbi', [ProjectController::class, 'index'])->name('projects.index');
     Route::get('darbi/{project}', [ProjectController::class, 'show'])->name('projects.show');
+    Route::get('shopify-veikalu-izstrade', ServiceController::class)->defaults('service', 'shopify')->name('services.shopify');
     Route::get('rezervaciju-sistemu-izstrade', ServiceController::class)->defaults('service', 'booking')->name('services.booking');
     Route::get('par-mums', $showAboutPage)->name('about');
     Route::view('privatuma-politika', 'site.privacy.lv')->name('privacy');

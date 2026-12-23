@@ -1,6 +1,47 @@
 <?php
 
 return [
+    'shopify' => [
+        'name' => 'Shopify veikalu izstrāde',
+        'title' => 'Shopify interneta veikalu izstrāde',
+        'description' => 'Izstrādājam Shopify interneta veikalus ar dizainu, kas veidots tieši jūsu zīmolam. Apskatiet divus veikalus, ko izveidojām, un pastāstiet par savu.',
+        'lead' => 'Interneta veikals ar dizainu, kas veidots tieši jūsu zīmolam, un vadību, ar ko tiksiet galā paši.',
+        'cta' => 'Pastāstiet par savu veikalu',
+        'projects' => 'Veikali, ko izveidojām',
+        'reason' => [
+            'heading' => 'Kāpēc Shopify',
+            'text' => "Shopify parūpējas par serveriem, atjauninājumiem un drošu apmaksu. Jums paliek preces, pasūtījumi un klienti.\n\nTas neder visiem. Par Shopify jāmaksā katru mēnesi, un ļoti neparastam pasūtīšanas procesam labāk der atsevišķi izstrādāta sistēma. Ja tā būs jūsu gadījumā, mēs to arī pateiksim.",
+        ],
+        'features' => [
+            'heading' => 'Kas var būt jūsu veikalā',
+            'items' => [
+                ['title' => 'Savs dizains', 'text' => 'Veikala dizaina tēmu izstrādājam jūsu zīmolam, nevis pārkrāsojam gatavu sagatavi.'],
+                ['title' => 'Ierasti maksājumi', 'text' => 'Pircēji var maksāt ar karti vai caur savu internetbanku.'],
+                ['title' => 'Piegāde uz pakomātu', 'text' => 'Veikalam var pievienot Omniva un DPD pakomātus.'],
+                ['title' => 'Preces pārvaldāt paši', 'text' => 'Preces, cenas un atlaides maināt Shopify panelī, bez programmētāja.'],
+                ['title' => 'Vairākas valodas', 'text' => 'Abi mūsu izstrādātie veikali ir latviešu un angļu valodā.'],
+                ['title' => 'Veikals un mājaslapa kopā', 'text' => 'Pakalpojumi, jūsu stāsts un preces var būt vienā lapā.'],
+            ],
+        ],
+        'steps' => [
+            'heading' => 'Kā notiek izstrāde',
+            'items' => [
+                ['title' => 'Saruna', 'text' => 'Pastāstāt, ko pārdodat, kam un kā to darāt tagad.'],
+                ['title' => 'Piedāvājums', 'text' => 'Saņemat aprakstu, kas veikalā būs, un cenu.'],
+                ['title' => 'Izstrāde', 'text' => 'Veikalu varat apskatīt un izmēģināt, kamēr tas vēl top.'],
+                ['title' => 'Palaišana', 'text' => 'Parādām, kā pievienot preces un apstrādāt pasūtījumus, un palīdzam arī pēc tam.'],
+            ],
+        ],
+        'questions' => [
+            'heading' => 'Biežākie jautājumi',
+            'items' => [
+                ['title' => 'Cik maksā Shopify veikala izstrāde?', 'text' => 'Tas atkarīgs no dizaina, preču daudzuma un tā, kādi maksājumu un piegādes veidi vajadzīgi. Pastāstiet, ko pārdodat, un cenu uzzināsiet pirms darba sākuma.'],
+                ['title' => 'Vai par pašu Shopify jāmaksā atsevišķi?', 'text' => 'Jā. Shopify ir ikmēneša abonements, ko maksājat tieši Shopify. Summa atkarīga no plāna, un palīdzēsim izvēlēties tādu, kurā nav jāmaksā par lieko.'],
+                ['title' => 'Shopify vai WooCommerce?', 'text' => 'Shopify ir vieglāk uzturēt, jo par serveri un atjauninājumiem jums nav jādomā. WooCommerce nav obligāta ikmēneša abonementa, toties par serveri, atjauninājumiem un drošību jārūpējas pašiem. Mēs veidojam Shopify veikalus.'],
+                ['title' => 'Vai var pārcelt veikalu, kas mums jau ir?', 'text' => 'Parasti jā. Atsūtiet veikala adresi, un mēs pateiksim, ko var pārnest un ko labāk veidot no jauna.'],
+            ],
+        ],
+    ],
     'booking' => [
         'name' => 'Rezervāciju sistēmu izstrāde',
         'title' => 'Rezervāciju sistēmu izstrāde mājaslapām',
