@@ -1,4 +1,3 @@
-import 'animate.css';
 import './before-after';
 
 document.querySelectorAll('[data-menu]').forEach((menu) => {

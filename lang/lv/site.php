@@ -60,6 +60,9 @@ return [
         'text' => 'Iespējams, adrese ir mainījusies vai tajā ir drukas kļūda.',
         'home' => 'Uz sākumlapu',
     ],
+    'about' => [
+        'title' => 'Par mums',
+    ],
     'contact' => [
         'heading' => 'Kāda ir jūsu mājaslapa tagad?',
         'text' => 'Atsūtiet adresi, un mēs bez maksas pateiksim, ko tajā mainītu.',
@@ -83,5 +86,6 @@ return [
     ],
     'footer' => [
         'registration_number' => 'Reģ. nr.',
+        'privacy' => 'Privātuma politika',
     ],
 ];

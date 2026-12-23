@@ -1,3 +1,5 @@
+@use('App\Support\LocalizedUrl')
+
 @php
     $input = 'mt-1.5 block w-full rounded-lg bg-white px-4.5 py-3.5 text-lg/normal text-ink placeholder:text-[#6d767b]';
 @endphp
@@ -64,7 +66,10 @@
                         class="mt-0.5 size-5 shrink-0 accent-white"
                         @error('terms') aria-invalid="true" aria-describedby="review-terms-error" @enderror
                     />
-                    <span>{{ __('site.contact.terms') }}</span>
+                    <span>
+                        {{ __('site.contact.terms') }}
+                        <a href="{{ LocalizedUrl::to('privacy') }}" target="_blank" class="text-white underline underline-offset-4">{{ __('site.footer.privacy') }}</a>
+                    </span>
                 </label>
                 <x-site.field-error field="terms" id="review-terms-error" />
             </div>

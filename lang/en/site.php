@@ -60,6 +60,9 @@ return [
         'text' => 'The address may have changed or contain a typo.',
         'home' => 'Go to the homepage',
     ],
+    'about' => [
+        'title' => 'About us',
+    ],
     'contact' => [
         'heading' => 'What is your website like today?',
         'text' => 'Send us the address, and we’ll tell you what we would change. It’s free.',
@@ -83,5 +86,6 @@ return [
     ],
     'footer' => [
         'registration_number' => 'Reg. no.',
+        'privacy' => 'Privacy policy',
     ],
 ];

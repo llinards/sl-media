@@ -72,14 +72,15 @@
         border-color: var(--color-gray-200, currentColor);
     }
 
-    html:not([data-js]) [data-needs-js] {
-        display: none;
-    }
-
     .site :focus-visible {
         outline: 3px solid currentColor;
         outline-offset: 4px;
     }
+}
+
+/* Outside the layers, so it also wins over display utilities such as `grid` */
+html:not([data-js]) [data-needs-js] {
+    display: none;
 }
 
 [data-flux-field]:not(ui-radio, ui-checkbox) {

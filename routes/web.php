@@ -6,6 +6,7 @@ use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
 use App\Livewire\Settings\TwoFactor;
+use Illuminate\Contracts\View\View;
 use Illuminate\Support\Facades\Route;
 use Laravel\Fortify\Features;
 
@@ -32,22 +33,32 @@ Route::middleware(['auth'])->group(function () {
         ->name('two-factor.show');
 });
 
+$showAboutPage = function (): View {
+    abort_unless(config('site.about_published'), 404);
+
+    return view('site.about');
+};
+
 /*
  * Each language ends with its own fallback, so a mistyped address gets a "not found" page in that language.
  * English comes first because Laravel uses the first fallback that matches.
  */
-Route::middleware('locale:en')->prefix('en')->name('en.')->group(function () {
+Route::middleware('locale:en')->prefix('en')->name('en.')->group(function () use ($showAboutPage) {
     Route::get('/', HomeController::class)->name('home');
     Route::get('work', [ProjectController::class, 'index'])->name('projects.index');
     Route::get('work/{project}', [ProjectController::class, 'show'])->name('projects.show');
+    Route::get('about', $showAboutPage)->name('about');
+    Route::view('privacy-policy', 'site.privacy.en')->name('privacy');
 
     Route::fallback(fn () => abort(404))->name('not-found');
 });
 
-Route::middleware('locale:lv')->group(function () {
+Route::middleware('locale:lv')->group(function () use ($showAboutPage) {
     Route::get('/', HomeController::class)->name('home');
     Route::get('darbi', [ProjectController::class, 'index'])->name('projects.index');
     Route::get('darbi/{project}', [ProjectController::class, 'show'])->name('projects.show');
+    Route::get('par-mums', $showAboutPage)->name('about');
+    Route::view('privatuma-politika', 'site.privacy.lv')->name('privacy');
 
     Route::fallback(fn () => abort(404))->name('not-found');
 });
