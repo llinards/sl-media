@@ -1,9 +1,9 @@
 import './before-after';
 
-document.querySelectorAll('[data-menu]').forEach((menu) => {
-    menu.addEventListener('click', (event) => {
-        if (event.target.closest('a')) {
-            menu.open = false;
-        }
-    });
+document.addEventListener('click', (event) => {
+    const menu = event.target.closest('[data-menu]');
+
+    if (menu && event.target.closest('a')) {
+        menu.open = false;
+    }
 });

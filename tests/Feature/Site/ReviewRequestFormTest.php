@@ -34,6 +34,8 @@ it('saves and emails a request', function (string $contact, ?string $email, ?str
     'phone' => ['28324128', null, '28324128'],
     'phone with stray spaces' => [' +371 28 324 128 ', null, '+371 28 324 128'],
     'phone with brackets' => ['(+371) 28324128', null, '(+371) 28324128'],
+    'phone with dots' => ['28.324.128', null, '28.324.128'],
+    'phone copied from a website' => ["\u{00A0}+371\u{00A0}28\u{00A0}324\u{00A0}128", null, '+371 28 324 128'],
 ]);
 
 it('rejects something that is neither an email nor a phone number', function (string $contact) {

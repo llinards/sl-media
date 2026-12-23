@@ -26,6 +26,6 @@ class EmailOrPhone implements ValidationRule
     {
         $digits = preg_match_all('/\d/', $value);
 
-        return preg_match('/^[\d\s+()-]+$/', $value) === 1 && $digits >= 8 && $digits <= 15;
+        return preg_match('/^[\d\s+().-]+$/', $value) === 1 && $digits >= 8 && $digits <= 15;
     }
 }

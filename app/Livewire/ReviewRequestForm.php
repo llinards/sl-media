@@ -6,6 +6,7 @@ use App\Mail\ContactUsMessageSent;
 use App\Models\ContactUsMessage;
 use App\Rules\EmailOrPhone;
 use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Str;
 use Illuminate\View\View;
 use Livewire\Attributes\Locked;
 use Livewire\Component;
@@ -39,9 +40,9 @@ class ReviewRequestForm extends Component
     {
         $this->protectAgainstSpam();
 
-        $this->website = trim($this->website);
-        $this->contact = trim($this->contact);
-        $this->message = trim($this->message);
+        $this->website = Str::trim($this->website);
+        $this->contact = Str::squish($this->contact);
+        $this->message = Str::trim($this->message);
 
         $this->validate();
 

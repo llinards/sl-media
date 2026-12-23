@@ -1,11 +1,15 @@
-document.querySelectorAll('[data-before-after]').forEach((slider) => {
-    const input = slider.querySelector('input');
-    const stopIntro = () => slider.removeAttribute('data-intro');
+/*
+ * Listens on the document, so sliders also work on pages that Livewire swaps in without a full page load.
+ */
+const stopIntro = (event) => event.target.closest?.('[data-before-after]')?.removeAttribute('data-intro');
 
-    input.addEventListener('pointerdown', stopIntro);
-    input.addEventListener('input', () => {
-        stopIntro();
-        slider.style.setProperty('--split', `${input.value}%`);
-    });
-    slider.addEventListener('animationend', stopIntro);
+document.addEventListener('pointerdown', stopIntro);
+document.addEventListener('animationend', stopIntro);
+document.addEventListener('input', (event) => {
+    const slider = event.target.closest('[data-before-after]');
+
+    if (slider) {
+        stopIntro(event);
+        slider.style.setProperty('--split', `${event.target.value}%`);
+    }
 });
