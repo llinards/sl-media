@@ -4,9 +4,9 @@
             <h2 class="text-heading text-balance">{{ __('site.contact.heading') }}</h2>
             <p class="mt-4.5 max-w-[28em] text-xl/normal text-[#b9c0c4]">{{ __('site.contact.text') }}</p>
             <p class="mt-6 text-[#b9c0c4]">
-                {{ __('site.contact.call') }}
-                <a href="tel:{{ str_replace(' ', '', config('site.phone')) }}" class="font-bold whitespace-nowrap text-white underline-offset-4 hover:underline">
-                    {{ config('site.phone') }}
+                {{ __('site.contact.write') }}
+                <a href="mailto:{{ config('site.email') }}" class="font-bold whitespace-nowrap text-white underline-offset-4 hover:underline">
+                    {{ config('site.email') }}
                 </a>
             </p>
         </div>

@@ -63,10 +63,10 @@ return [
     'contact' => [
         'heading' => 'What is your website like today?',
         'text' => 'Send us the address, and we’ll tell you what we would change. It’s free.',
-        'call' => 'Or call:',
+        'write' => 'Or write to:',
         'website' => 'Website address, if you have one',
         'website_placeholder' => 'yourwebsite.com',
-        'contact' => 'Your email or phone',
+        'email' => 'Your email',
         'message' => 'Anything else we should know? (optional)',
         'terms' => 'I agree that my data is stored and processed in order to answer this request.',
         'submit' => 'Send',
@@ -75,8 +75,8 @@ return [
         'sent_text' => 'We will read it and get in touch with you.',
         'errors' => [
             'website_max' => 'The address is too long.',
-            'contact_required' => 'Enter an email or phone number so we can reply.',
-            'contact_invalid' => 'Check the email or phone number.',
+            'email_required' => 'Enter your email so we can reply.',
+            'email_invalid' => 'Check the email address.',
             'message_max' => 'The message can’t be longer than 1000 characters.',
             'terms_accepted' => 'We need your consent to send the request.',
         ],

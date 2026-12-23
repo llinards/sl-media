@@ -10,7 +10,7 @@
         </p>
 
         <h2>What we collect</h2>
-        <p>The request form sends us what you type into it: a website address, an email or phone number, and a message. Only the email or phone number is required.</p>
+        <p>The request form sends us what you type into it: a website address, an email address and a message. Only the email address is required.</p>
         <p>To keep the website secure, the server also stores your IP address and browser type during your visit.</p>
 
         <h2>Why we need it</h2>

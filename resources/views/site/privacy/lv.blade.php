@@ -15,7 +15,7 @@
         </p>
 
         <h2>Kādus datus vācam</h2>
-        <p>Pieteikuma formā saņemam to, ko tajā ierakstāt: mājaslapas adresi, e-pastu vai tālruni un ziņu. Obligāts ir tikai e-pasts vai tālrunis.</p>
+        <p>Pieteikuma formā saņemam to, ko tajā ierakstāt: mājaslapas adresi, e-pastu un ziņu. Obligāts ir tikai e-pasts.</p>
         <p>Lai lapa darbotos droši, serveris apmeklējuma laikā saglabā arī IP adresi un pārlūka veidu.</p>
 
         <h2>Kāpēc tie vajadzīgi</h2>

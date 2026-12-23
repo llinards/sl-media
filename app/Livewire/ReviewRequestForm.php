@@ -4,7 +4,6 @@ namespace App\Livewire;
 
 use App\Mail\ContactUsMessageSent;
 use App\Models\ContactUsMessage;
-use App\Rules\EmailOrPhone;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Str;
 use Illuminate\View\View;
@@ -20,7 +19,7 @@ class ReviewRequestForm extends Component
 
     public string $website = '';
 
-    public string $contact = '';
+    public string $email = '';
 
     public string $message = '';
 
@@ -41,17 +40,14 @@ class ReviewRequestForm extends Component
         $this->protectAgainstSpam();
 
         $this->website = Str::trim($this->website);
-        $this->contact = Str::squish($this->contact);
+        $this->email = Str::trim($this->email);
         $this->message = Str::trim($this->message);
 
         $this->validate();
 
-        $isEmail = str_contains($this->contact, '@');
-
         $enquiry = ContactUsMessage::create([
             'website' => $this->website ?: null,
-            'email' => $isEmail ? $this->contact : null,
-            'phone' => $isEmail ? null : $this->contact,
+            'email' => $this->email,
             'question' => $this->message ?: null,
             'terms' => $this->terms,
         ]);
@@ -67,13 +63,13 @@ class ReviewRequestForm extends Component
     }
 
     /**
-     * @return array<string, list<mixed>>
+     * @return array<string, list<string>>
      */
     protected function rules(): array
     {
         return [
             'website' => ['string', 'max:255'],
-            'contact' => ['required', 'string', 'max:255', new EmailOrPhone],
+            'email' => ['required', 'string', 'max:255', 'email'],
             'message' => ['string', 'max:1000'],
             'terms' => ['accepted'],
         ];
@@ -86,8 +82,9 @@ class ReviewRequestForm extends Component
     {
         return [
             'website.max' => __('site.contact.errors.website_max'),
-            'contact.required' => __('site.contact.errors.contact_required'),
-            'contact.max' => __('site.contact.errors.contact_invalid'),
+            'email.required' => __('site.contact.errors.email_required'),
+            'email.max' => __('site.contact.errors.email_invalid'),
+            'email.email' => __('site.contact.errors.email_invalid'),
             'message.max' => __('site.contact.errors.message_max'),
             'terms.accepted' => __('site.contact.errors.terms_accepted'),
         ];

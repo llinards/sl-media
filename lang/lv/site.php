@@ -63,10 +63,10 @@ return [
     'contact' => [
         'heading' => 'Kāda ir jūsu mājaslapa tagad?',
         'text' => 'Atsūtiet adresi, un mēs bez maksas pateiksim, ko tajā mainītu.',
-        'call' => 'Vai zvaniet:',
+        'write' => 'Vai rakstiet:',
         'website' => 'Mājaslapas adrese, ja tāda ir',
         'website_placeholder' => 'jusulapa.lv',
-        'contact' => 'Jūsu e-pasts vai tālrunis',
+        'email' => 'Jūsu e-pasts',
         'message' => 'Ko vēl mums vajadzētu zināt? (nav obligāti)',
         'terms' => 'Piekrītu, ka mani dati tiek glabāti un apstrādāti, lai atbildētu uz šo pieteikumu.',
         'submit' => 'Nosūtīt',
@@ -75,8 +75,8 @@ return [
         'sent_text' => 'Mēs to izlasīsim un sazināsimies ar jums.',
         'errors' => [
             'website_max' => 'Adrese ir pārāk gara.',
-            'contact_required' => 'Norādiet e-pastu vai tālruni, lai varam atbildēt.',
-            'contact_invalid' => 'Pārbaudiet e-pastu vai tālruņa numuru.',
+            'email_required' => 'Norādiet e-pastu, lai varam atbildēt.',
+            'email_invalid' => 'Pārbaudiet e-pasta adresi.',
             'message_max' => 'Ziņa nedrīkst būt garāka par 1000 rakstzīmēm.',
             'terms_accepted' => 'Lai nosūtītu pieteikumu, nepieciešama jūsu piekrišana.',
         ],

@@ -31,18 +31,17 @@
             </div>
 
             <div>
-                <label for="review-contact" class="font-medium">{{ __('site.contact.contact') }}</label>
+                <label for="review-email" class="font-medium">{{ __('site.contact.email') }}</label>
                 <input
-                    id="review-contact"
-                    type="text"
-                    autocapitalize="none"
-                    spellcheck="false"
+                    id="review-email"
+                    type="email"
+                    autocomplete="email"
                     required
-                    wire:model="contact"
+                    wire:model="email"
                     class="{{ $input }}"
-                    @error('contact') aria-invalid="true" aria-describedby="review-contact-error" @enderror
+                    @error('email') aria-invalid="true" aria-describedby="review-email-error" @enderror
                 />
-                <x-site.field-error field="contact" id="review-contact-error" />
+                <x-site.field-error field="email" id="review-email-error" />
             </div>
 
             <div>

@@ -30,7 +30,7 @@ class ContactUsMessageSent extends Mailable
     {
         return new Envelope(
             from: config('site.email'),
-            replyTo: $this->enquiry->email === null ? [] : [new Address($this->enquiry->email)],
+            replyTo: [new Address($this->enquiry->email)],
             subject: 'Jauns pieteikums no mājaslapas'
         );
     }
@@ -46,7 +46,6 @@ class ContactUsMessageSent extends Mailable
                 'fields' => array_filter([
                     'Mājaslapa' => $this->enquiry->website,
                     'E-pasts' => $this->enquiry->email,
-                    'Tālrunis' => $this->enquiry->phone,
                     'Ziņa' => $this->enquiry->question,
                 ]),
             ],

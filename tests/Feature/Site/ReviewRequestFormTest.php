@@ -11,10 +11,10 @@ beforeEach(function () {
     config(['honeypot.enabled' => false]);
 });
 
-it('saves and emails a request', function (string $contact, ?string $email, ?string $phone) {
+it('saves and emails a request', function (string $email) {
     Livewire::test(ReviewRequestForm::class)
         ->set('website', 'jusulapa.lv')
-        ->set('contact', $contact)
+        ->set('email', $email)
         ->set('message', 'Gribu jaunu lapu')
         ->set('terms', true)
         ->call('submit')
@@ -23,27 +23,22 @@ it('saves and emails a request', function (string $contact, ?string $email, ?str
 
     $this->assertDatabaseHas('contact_us_messages', [
         'website' => 'jusulapa.lv',
-        'email' => $email,
-        'phone' => $phone,
+        'email' => 'anna@example.lv',
         'question' => 'Gribu jaunu lapu',
         'terms' => true,
     ]);
     Mail::assertSent(ContactUsMessageSent::class, 'linards@slmedia.lv');
 })->with([
-    'email' => ['anna@example.lv', 'anna@example.lv', null],
-    'phone' => ['28324128', null, '28324128'],
-    'phone with stray spaces' => [' +371 28 324 128 ', null, '+371 28 324 128'],
-    'phone with brackets' => ['(+371) 28324128', null, '(+371) 28324128'],
-    'phone with dots' => ['28.324.128', null, '28.324.128'],
-    'phone copied from a website' => ["\u{00A0}+371\u{00A0}28\u{00A0}324\u{00A0}128", null, '+371 28 324 128'],
+    'typed' => 'anna@example.lv',
+    'copied with spaces around it' => "\u{00A0}anna@example.lv ",
 ]);
 
-it('rejects something that is neither an email nor a phone number', function (string $contact) {
+it('rejects anything that is not an email', function (string $email) {
     Livewire::test(ReviewRequestForm::class)
-        ->set('contact', $contact)
+        ->set('email', $email)
         ->set('terms', true)
         ->call('submit')
-        ->assertHasErrors('contact');
+        ->assertHasErrors('email');
 
     $this->assertDatabaseEmpty('contact_us_messages');
     Mail::assertNothingSent();
@@ -52,12 +47,12 @@ it('rejects something that is neither an email nor a phone number', function (st
     'only spaces' => '   ',
     'unfinished email' => 'anna@',
     'a name' => 'Anna',
-    'too few digits' => '123',
+    'phone number' => '+371 28 324 128',
 ]);
 
 it('requires consent', function () {
     Livewire::test(ReviewRequestForm::class)
-        ->set('contact', '28324128')
+        ->set('email', 'anna@example.lv')
         ->call('submit')
         ->assertHasErrors('terms');
 
@@ -66,7 +61,7 @@ it('requires consent', function () {
 
 it('rejects text that is too long', function (string $field, int $limit) {
     Livewire::test(ReviewRequestForm::class)
-        ->set('contact', '28324128')
+        ->set('email', 'anna@example.lv')
         ->set('terms', true)
         ->set($field, str_repeat('a', $limit + 1))
         ->call('submit')
@@ -75,13 +70,13 @@ it('rejects text that is too long', function (string $field, int $limit) {
 
 it('accepts a request without a website or message', function () {
     Livewire::test(ReviewRequestForm::class)
-        ->set('contact', '28324128')
+        ->set('email', 'anna@example.lv')
         ->set('website', '  ')
         ->set('terms', true)
         ->call('submit')
         ->assertSet('sent', true);
 
-    $this->assertDatabaseHas('contact_us_messages', ['phone' => '28324128', 'website' => null, 'question' => null]);
+    $this->assertDatabaseHas('contact_us_messages', ['email' => 'anna@example.lv', 'website' => null, 'question' => null]);
 });
 
 it('still reports success when the email cannot be sent', function () {
@@ -89,7 +84,7 @@ it('still reports success when the email cannot be sent', function () {
     Mail::shouldReceive('to->send')->andThrow(new RuntimeException('Mail server down'));
 
     Livewire::test(ReviewRequestForm::class)
-        ->set('contact', '28324128')
+        ->set('email', 'anna@example.lv')
         ->set('terms', true)
         ->call('submit')
         ->assertSet('sent', true);
@@ -102,7 +97,7 @@ it('stops automated submissions', function () {
     config(['honeypot.enabled' => true]);
 
     Livewire::test(ReviewRequestForm::class)
-        ->set('contact', '28324128')
+        ->set('email', 'anna@example.lv')
         ->set('terms', true)
         ->call('submit')
         ->assertForbidden();
@@ -115,13 +110,13 @@ it('shows errors in the language of the page', function () {
 
     Livewire::test(ReviewRequestForm::class)
         ->call('submit')
-        ->assertSee('Norādiet e-pastu vai tālruni')
+        ->assertSee('Norādiet e-pastu, lai varam atbildēt')
         ->assertSee('nepieciešama jūsu piekrišana');
 });
 
 it('lets Linards reply straight to the customer', function () {
     Livewire::test(ReviewRequestForm::class)
-        ->set('contact', 'anna@example.lv')
+        ->set('email', 'anna@example.lv')
         ->set('terms', true)
         ->call('submit');
 
@@ -130,16 +125,15 @@ it('lets Linards reply straight to the customer', function () {
 
 it('emails only the fields that were filled in, as plain text', function () {
     Livewire::test(ReviewRequestForm::class)
-        ->set('contact', '28324128')
+        ->set('email', 'anna@example.lv')
         ->set('message', '<script>alert(1)</script>')
         ->set('terms', true)
         ->call('submit');
 
     Mail::assertSent(ContactUsMessageSent::class, function (ContactUsMessageSent $mail) {
-        $mail->assertSeeInHtml('28324128')
+        $mail->assertSeeInHtml('anna@example.lv')
             ->assertSeeInHtml('<script>alert(1)</script>')
             ->assertDontSeeInHtml('<script>', false)
-            ->assertDontSeeInHtml('E-pasts')
             ->assertDontSeeInHtml('Mājaslapa:');
 
         return true;
