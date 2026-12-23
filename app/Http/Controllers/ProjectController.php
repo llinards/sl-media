@@ -22,6 +22,11 @@ class ProjectController extends Controller
      */
     public function show(Project $project): View
     {
-        abort(404);
+        abort_unless($project->is_published, 404);
+
+        return view('site.projects.show', [
+            'project' => $project,
+            'nextProject' => $project->next(),
+        ]);
     }
 }

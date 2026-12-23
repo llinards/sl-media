@@ -1,5 +1,7 @@
 @use('App\Support\LocalizedUrl')
 
+@props(['inverted' => false])
+
 @php
     $links = [
         LocalizedUrl::to('projects.index') => __('site.nav.work'),
@@ -22,7 +24,14 @@
         <x-site.language-switch />
     </nav>
 
-    <a href="#contact" class="rounded-lg bg-ink px-5 py-2.5 text-base font-bold whitespace-nowrap text-white hover:bg-[#3a4044]">
+    <a
+        href="#contact"
+        @class([
+            'rounded-lg px-5 py-2.5 text-base font-bold whitespace-nowrap',
+            'bg-ink text-white hover:bg-[#3a4044]' => ! $inverted,
+            'bg-white text-ink hover:bg-[#e6e6e6]' => $inverted,
+        ])
+    >
         {{ __('site.nav.contact') }}
     </a>
 

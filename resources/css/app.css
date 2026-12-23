@@ -72,6 +72,10 @@
         border-color: var(--color-gray-200, currentColor);
     }
 
+    html:not([data-js]) [data-needs-js] {
+        display: none;
+    }
+
     .site :focus-visible {
         outline: 3px solid currentColor;
         outline-offset: 4px;

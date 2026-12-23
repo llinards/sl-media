@@ -4,6 +4,7 @@
     'title',
     'description' => null,
     'indexable' => true,
+    'color' => null,
 ])
 
 @php
@@ -18,6 +19,7 @@
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+        <script>document.documentElement.dataset.js = ''</script>
         <title>{{ $fullTitle }}</title>
         @if ($description)
             <meta name="description" content="{{ $description }}" />
@@ -54,7 +56,9 @@
         <a href="#content" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-ink focus:p-4 focus:text-white">
             {{ __('site.nav.skip') }}
         </a>
-        <x-site.header />
+        <div @class(['bg-(--project) text-white' => $color]) @style(["--project: {$color}" => $color])>
+            <x-site.header :inverted="filled($color)" />
+        </div>
         <main id="content" class="flex-1">
             {{ $slot }}
         </main>
