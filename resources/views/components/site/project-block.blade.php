@@ -43,7 +43,7 @@
             >{{ $project->text('summary') }}</p>
             <a
                 href="{{ LocalizedUrl::to('projects.show', $project) }}"
-                class="border-b-2 pb-0.5 font-bold after:absolute after:inset-0"
+                class="border-b-2 pb-0.5 font-bold after:absolute after:inset-0 after:z-10"
             >{{ __('site.projects.view') }}<span class="sr-only">: {{ $project->name }}</span></a>
         </div>
         <div

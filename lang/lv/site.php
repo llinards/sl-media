@@ -18,6 +18,18 @@ return [
         'heading' => 'Jūsu uzņēmums ir izaudzis. Mājaslapa vēl ne.',
         'lead' => 'Izstrādājam jaunas mājaslapas un interneta veikalus uzņēmumiem, kuriem vecā lapa vairs neder.',
         'cta' => 'Pastāstiet par savu lapu',
+        'work' => 'Uzņēmumi, kuru lapas jau ir jaunas',
+        'all_projects' => 'Visi darbi',
+    ],
+    'services' => [
+        'heading' => 'Viss jūsu mājaslapai vienuviet',
+        'text' => 'No pirmās sarunas līdz gatavai lapai. Jums nav jāmeklē vairāki uzņēmumi.',
+        'items' => [
+            ['title' => 'Mājaslapas uzņēmumiem', 'text' => 'Individuāli izstrādāta lapa, nevis gatava sagatave ar jūsu logotipu.'],
+            ['title' => 'Interneta veikali', 'text' => 'Shopify veikals ar dizainu, kas veidots tieši jūsu zīmolam.'],
+            ['title' => 'Rezervācijas un pieteikumi', 'text' => 'Klienti piesakās vai rezervē paši, tieši jūsu lapā.'],
+            ['title' => 'Lapas vairākās valodās', 'text' => 'Viena lapa klientiem Latvijā un ārvalstīs.'],
+        ],
     ],
     'projects' => [
         'title' => 'Darbi',

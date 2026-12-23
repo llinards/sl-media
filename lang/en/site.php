@@ -18,6 +18,18 @@ return [
         'heading' => 'Your business has grown. Your website hasn’t.',
         'lead' => 'We build new websites and online shops for businesses that have outgrown their old one.',
         'cta' => 'Tell us about your website',
+        'work' => 'Businesses that already have their new website',
+        'all_projects' => 'All projects',
+    ],
+    'services' => [
+        'heading' => 'Everything your website needs, in one place',
+        'text' => 'From the first conversation to the finished website. You don’t need to look for several companies.',
+        'items' => [
+            ['title' => 'Business websites', 'text' => 'Built individually for you, not a ready-made template with your logo.'],
+            ['title' => 'Online shops', 'text' => 'A Shopify store with a design made for your brand.'],
+            ['title' => 'Bookings and sign-ups', 'text' => 'Customers sign up or book by themselves, right on your website.'],
+            ['title' => 'Multilingual websites', 'text' => 'One website for customers in Latvia and abroad.'],
+        ],
     ],
     'projects' => [
         'title' => 'Our work',

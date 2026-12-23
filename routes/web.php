@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProjectController;
 use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
@@ -36,7 +37,7 @@ Route::middleware(['auth'])->group(function () {
  * English comes first because Laravel uses the first fallback that matches.
  */
 Route::middleware('locale:en')->prefix('en')->name('en.')->group(function () {
-    Route::view('/', 'site.home')->name('home');
+    Route::get('/', HomeController::class)->name('home');
     Route::get('work', [ProjectController::class, 'index'])->name('projects.index');
     Route::get('work/{project}', [ProjectController::class, 'show'])->name('projects.show');
 
@@ -44,7 +45,7 @@ Route::middleware('locale:en')->prefix('en')->name('en.')->group(function () {
 });
 
 Route::middleware('locale:lv')->group(function () {
-    Route::view('/', 'site.home')->name('home');
+    Route::get('/', HomeController::class)->name('home');
     Route::get('darbi', [ProjectController::class, 'index'])->name('projects.index');
     Route::get('darbi/{project}', [ProjectController::class, 'show'])->name('projects.show');
 
