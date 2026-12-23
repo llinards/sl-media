@@ -24,7 +24,7 @@ return [
         'heading' => 'Ko varam izveidot jūsu uzņēmumam',
         'text' => 'Pastāstiet, kas jums vajadzīgs, un mēs parūpēsimies par pārējo, no idejas līdz gatavai mājaslapai.',
         'items' => [
-            ['title' => 'Mājaslapas uzņēmumiem', 'text' => 'Individuāli izstrādāta lapa, nevis gatava sagatave ar jūsu logotipu.'],
+            ['title' => 'Mājaslapas', 'text' => 'Individuāli izstrādāta lapa, nevis gatava sagatave ar jūsu logotipu.'],
             ['title' => 'Interneta veikali', 'text' => 'Shopify veikals ar dizainu, kas veidots tieši jūsu zīmolam.'],
         ],
     ],
