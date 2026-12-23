@@ -14,9 +14,9 @@ return [
     ],
     'home' => [
         'title' => 'Mājaslapu izstrāde uzņēmumiem',
-        'description' => 'Izstrādājam jaunas mājaslapas un interneta veikalus uzņēmumiem, kuriem vecā lapa vairs neder.',
+        'description' => 'Mājaslapu un interneta veikalu izstrāde uzņēmumiem Latvijā. Apskatiet mūsu darbus un bez maksas uzziniet, ko uzlabot savā mājaslapā.',
         'heading' => 'Jūsu uzņēmums ir izaudzis. Mājaslapa vēl nē.',
-        'lead' => 'Izstrādājam jaunas mājaslapas un interneta veikalus uzņēmumiem, kuriem vecā lapa vairs neder.',
+        'lead' => 'Izveidosim jaunu mājaslapu vai interneta veikalu, kas augs līdzi jūsu uzņēmumam.',
         'cta' => 'Pastāstiet par savu lapu',
         'work' => 'Uzņēmumi, kuru lapas jau ir jaunas',
         'all_projects' => 'Visi darbi',
