@@ -32,11 +32,11 @@ it('opens with a plain screenshot when the first project has no old version', fu
 it('shows no project section when the opening project is the only one', function () {
     Project::factory()->create();
 
-    $this->get('/')->assertOk()->assertDontSee('Mūsu izstrādātās mājaslapas');
+    $this->get('/')->assertOk()->assertDontSee('Mājaslapas, ar kurām lepojamies');
 });
 
 it('works before any project is loaded', function () {
     $this->get('/')->assertOk()
         ->assertSee('Jūsu uzņēmums ir izaudzis')
-        ->assertDontSee('Mūsu izstrādātās mājaslapas');
+        ->assertDontSee('Mājaslapas, ar kurām lepojamies');
 });

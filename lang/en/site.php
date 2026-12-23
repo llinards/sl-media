@@ -17,7 +17,7 @@ return [
         'description' => 'Website and online shop development for businesses in Latvia. See our work and find out for free what to improve on your website.',
         'heading' => 'Your business has grown. Your website hasn’t.',
         'cta' => 'Tell us about your website',
-        'work' => 'Websites we’ve built',
+        'work' => 'Websites we’re proud of',
         'all_projects' => 'All projects',
     ],
     'services' => [
