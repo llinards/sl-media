@@ -1,3 +1,5 @@
+@use('App\Support\LocalizedUrl')
+
 {{--
     The arrows grow out of the black box and are drawn like the logo. On phones both services take up equal rows, so
     stretching the drawing to the height of the list keeps every arrow pointing at the middle of its service.
@@ -47,7 +49,13 @@
             <dl class="grid auto-rows-fr wide:grid-cols-2 wide:pt-4 wide:text-center">
                 @foreach (__('site.services.items') as $service)
                     <div class="flex flex-col justify-center gap-2 py-8 wide:justify-start wide:px-4 wide:py-0">
-                        <dt class="text-subheading text-balance">{{ $service['title'] }}</dt>
+                        <dt class="text-subheading text-balance">
+                            @isset($service['page'])
+                                <a href="{{ LocalizedUrl::to("services.{$service['page']}") }}" class="decoration-3 underline-offset-6 hover:underline">{{ $service['title'] }}</a>
+                            @else
+                                {{ $service['title'] }}
+                            @endisset
+                        </dt>
                         <dd class="text-soft wide:mx-auto wide:max-w-[22em] wide:text-balance">{{ $service['text'] }}</dd>
                     </div>
                 @endforeach

@@ -58,3 +58,10 @@ it('has the same service text keys in both languages', function () {
 
     expect($keys('en'))->toEqualCanonicalizing($keys('lv'));
 });
+
+it('links to the Shopify page from the online shops on the homepage', function (string $home, string $title, string $page) {
+    $this->get($home)->assertSeeInOrder(['<dt', 'href="'.url($page).'"', $title, '</dt>'], false);
+})->with([
+    'Latvian' => ['/', 'Interneta veikali', '/shopify-veikalu-izstrade'],
+    'English' => ['/en', 'Online shops', '/en/shopify-store-development'],
+]);

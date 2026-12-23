@@ -25,7 +25,7 @@ return [
         'text' => 'Pastāstiet, kas jums vajadzīgs, un mēs parūpēsimies par pārējo, no idejas līdz gatavai mājaslapai.',
         'items' => [
             ['title' => 'Mājaslapas', 'text' => 'Individuāli izstrādāta lapa, nevis gatava sagatave ar jūsu logotipu.'],
-            ['title' => 'Interneta veikali', 'text' => 'Shopify veikals ar dizainu, kas veidots tieši jūsu zīmolam.'],
+            ['title' => 'Interneta veikali', 'page' => 'shopify', 'text' => 'Shopify veikals ar dizainu, kas veidots tieši jūsu zīmolam.'],
         ],
     ],
     'projects' => [

@@ -25,7 +25,7 @@ return [
         'text' => 'Tell us what you need and we’ll take care of the rest, from the first idea to the finished website.',
         'items' => [
             ['title' => 'Websites', 'text' => 'Built individually for you, not a ready-made template with your logo.'],
-            ['title' => 'Online shops', 'text' => 'A Shopify store with a design made for your brand.'],
+            ['title' => 'Online shops', 'page' => 'shopify', 'text' => 'A Shopify store with a design made for your brand.'],
         ],
     ],
     'projects' => [
