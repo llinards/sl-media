@@ -7,7 +7,7 @@
 <meta name="description" content="{{ $description ?? config('app.description', 'S&L Media SIA') }}" />
 <meta name="keywords" content="{{ $keywords ?? config('app.keywords', '') }}" />
 <meta name="author" content="S&L Media SIA" />
-<meta name="robots" content="index, follow" />
+<meta name="robots" content="noindex" />
 <meta name="language" content="en" />
 
 <!-- Open Graph / Facebook -->

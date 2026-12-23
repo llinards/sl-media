@@ -1,6 +1,7 @@
 @use('App\Support\LocalizedUrl')
+@use('App\Support\StructuredData')
 
-<x-layouts.main :title="__('site.home.title')" :description="__('site.home.description')">
+<x-layouts.main :title="__('site.home.title')" :description="__('site.home.description')" :structured-data="StructuredData::company()">
     <div class="site-container grid items-end gap-6.5 pt-8.5 pb-9 wide:grid-cols-[1.5fr_1fr] wide:gap-14">
         <h1 class="text-display text-balance">{{ __('site.home.heading') }}</h1>
         <div>

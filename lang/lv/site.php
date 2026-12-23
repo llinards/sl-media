@@ -29,7 +29,7 @@ return [
         ],
     ],
     'projects' => [
-        'title' => 'Darbi',
+        'title' => 'Mūsu darbi: mājaslapas un interneta veikali',
         'description' => 'Mājaslapas un interneta veikali, ko esam izstrādājuši Latvijas uzņēmumiem.',
         'heading' => 'Darbi',
         'view' => 'Skatīt projektu',

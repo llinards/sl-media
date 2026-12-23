@@ -11,6 +11,13 @@ return [
     'name' => 'S&L Media SIA',
     'registration_number' => '40203531461',
     'address' => 'Enerģētikas iela 2-5, Mālpils, Siguldas novads, Latvija, LV-2152',
+    'postal_address' => [
+        'streetAddress' => 'Enerģētikas iela 2-5',
+        'addressLocality' => 'Mālpils',
+        'addressRegion' => 'Siguldas novads',
+        'postalCode' => 'LV-2152',
+        'addressCountry' => 'LV',
+    ],
     'email' => 'linards@slmedia.lv',
     'phone' => '+371 28 324 128',
 

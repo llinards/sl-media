@@ -5,6 +5,7 @@
     'description' => null,
     'indexable' => true,
     'color' => null,
+    'structuredData' => null,
 ])
 
 @php
@@ -41,6 +42,10 @@
             @endif
             <meta property="og:image" content="{{ asset('images/og-image.jpg') }}" />
             <meta name="twitter:card" content="summary_large_image" />
+
+            @if ($structuredData)
+                <script type="application/ld+json">@json($structuredData)</script>
+            @endif
         @else
             <meta name="robots" content="noindex" />
         @endif

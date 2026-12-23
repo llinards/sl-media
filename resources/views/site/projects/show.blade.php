@@ -1,6 +1,15 @@
 @use('App\Support\LocalizedUrl')
+@use('App\Support\StructuredData')
 
-<x-layouts.main :title="$project->name" :description="$project->text('summary')" :color="$project->color">
+<x-layouts.main
+    :title="$project->text('deliverables').': '.$project->name"
+    :description="$project->text('summary')"
+    :color="$project->color"
+    :structured-data="StructuredData::breadcrumbs([
+        __('site.nav.work') => LocalizedUrl::to('projects.index'),
+        $project->name => LocalizedUrl::to('projects.show', $project),
+    ])"
+>
     <div style="--project: {{ $project->color }}">
         <div class="bg-(--project) pb-30 text-white wide:pb-62.5">
             <div class="site-container grid items-end gap-6.5 py-13.5 wide:grid-cols-[1.5fr_1fr] wide:gap-14">

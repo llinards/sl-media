@@ -29,7 +29,7 @@ return [
         ],
     ],
     'projects' => [
-        'title' => 'Our work',
+        'title' => 'Our work: websites and online shops',
         'description' => 'Websites and online shops we have built for Latvian businesses.',
         'heading' => 'Our work',
         'view' => 'View project',
