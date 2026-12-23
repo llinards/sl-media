@@ -26,8 +26,8 @@ return [
         'items' => [
             ['title' => 'Mājaslapas uzņēmumiem', 'text' => 'Individuāli izstrādāta lapa, nevis gatava sagatave ar jūsu logotipu.'],
             ['title' => 'Interneta veikali', 'text' => 'Shopify veikals ar dizainu, kas veidots tieši jūsu zīmolam.'],
-            ['title' => 'Rezervācijas un pieteikumi', 'text' => 'Klienti piesakās vai rezervē paši, tieši jūsu lapā.'],
-            ['title' => 'Lapas vairākās valodās', 'text' => 'Viena lapa klientiem Latvijā un ārvalstīs.'],
+            ['title' => 'Rezervācijas un pieraksts', 'text' => 'Klienti var rezervēt vai pierakstīties tiešsaistē, arī tad, kad jūs nestrādājat.'],
+            ['title' => 'Mājaslapas vairākās valodās', 'text' => 'Latviski, angliski vai citā valodā, lai uzrunātu arī ārvalstu klientus.'],
         ],
     ],
     'projects' => [
