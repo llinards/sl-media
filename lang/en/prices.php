@@ -37,7 +37,7 @@ return [
     ],
     'maintenance' => [
         'heading' => 'Website maintenance',
-        'text' => 'It’s optional, but it gives you peace of mind. You focus on your business, and we take care of the website. The plans don’t cover Shopify stores.',
+        'text' => 'It’s optional, but it gives you peace of mind. You focus on your business, and we take care of the website. The plans don’t cover Shopify stores. For those, help costs €40 an hour.',
         'extra' => 'Work outside the plan',
         'plans' => [
             [

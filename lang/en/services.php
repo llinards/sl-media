@@ -29,7 +29,7 @@ return [
                 ['title' => 'Conversation', 'text' => 'You tell us what you sell, to whom, and how you do it today.'],
                 ['title' => 'Offer', 'text' => 'You get a description of what the store will have, and the price.'],
                 ['title' => 'Development', 'text' => 'You can see and try the store while it is still being built.'],
-                ['title' => 'Launch', 'text' => 'We show you how to add products and handle orders, and help afterwards too.'],
+                ['title' => 'Launch', 'text' => 'We show you how to add products and handle orders. If you need help later, it costs €40 an hour.'],
             ],
         ],
         'questions' => [

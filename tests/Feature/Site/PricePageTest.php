@@ -65,3 +65,12 @@ it('shows what every maintenance plan costs and includes', function (string $add
         'All inclusive', '€300–500 a month', '15% off', '24 hours', '8 development hours', '€20 an hour',
     ]],
 ]);
+
+it('is linked from the menu on wide and narrow screens', function (string $address, string $pricePage, string $label) {
+    $header = str($this->get($address)->getContent())->between('<header', '</header>');
+
+    expect($header->matchAll('#<a href="[^"]*'.preg_quote($pricePage).'"[^>]*>'.$label.'</a>#'))->toHaveCount(2);
+})->with([
+    'Latvian' => ['/', '/cik-maksa-majaslapas-izveide', 'Cenas'],
+    'English' => ['/en', '/en/website-prices', 'Prices'],
+]);

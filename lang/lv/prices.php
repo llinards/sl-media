@@ -37,7 +37,7 @@ return [
     ],
     'maintenance' => [
         'heading' => 'Mājaslapas uzturēšana',
-        'text' => 'Tā nav obligāta, bet ar to ir mierīgāk. Jūs nodarbojaties ar savu uzņēmumu, un par mājaslapu rūpējamies mēs. Pakas neattiecas uz Shopify veikaliem.',
+        'text' => 'Tā nav obligāta, bet ar to ir mierīgāk. Jūs nodarbojaties ar savu uzņēmumu, un par mājaslapu rūpējamies mēs. Pakas neattiecas uz Shopify veikaliem. Tiem palīdzība maksā 40 € stundā.',
         'extra' => 'Darbi ārpus plāna',
         'plans' => [
             [

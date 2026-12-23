@@ -6,6 +6,7 @@
     $links = [
         LocalizedUrl::to('projects.index') => __('site.nav.work'),
         LocalizedUrl::to('home').'#services' => __('site.nav.services'),
+        LocalizedUrl::to('prices') => __('site.nav.prices'),
     ];
 
     if (config('site.about_published')) {

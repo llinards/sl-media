@@ -29,7 +29,7 @@ return [
                 ['title' => 'Saruna', 'text' => 'Pastāstāt, ko pārdodat, kam un kā to darāt tagad.'],
                 ['title' => 'Piedāvājums', 'text' => 'Saņemat aprakstu, kas veikalā būs, un cenu.'],
                 ['title' => 'Izstrāde', 'text' => 'Veikalu varat apskatīt un izmēģināt, kamēr tas vēl top.'],
-                ['title' => 'Palaišana', 'text' => 'Parādām, kā pievienot preces un apstrādāt pasūtījumus, un palīdzam arī pēc tam.'],
+                ['title' => 'Palaišana', 'text' => 'Parādām, kā pievienot preces un apstrādāt pasūtījumus. Ja palīdzība vajadzīga arī vēlāk, tā maksā 40 € stundā.'],
             ],
         ],
         'questions' => [

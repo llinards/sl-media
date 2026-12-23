@@ -8,6 +8,7 @@ return [
         'home' => 'S&L Media homepage',
         'work' => 'Work',
         'services' => 'Services',
+        'prices' => 'Prices',
         'about' => 'About us',
         'contact' => 'Get in touch',
         'language' => 'Language',
@@ -84,7 +85,6 @@ return [
     ],
     'footer' => [
         'registration_number' => 'Reg. no.',
-        'prices' => 'Prices',
         'privacy' => 'Privacy policy',
     ],
 ];

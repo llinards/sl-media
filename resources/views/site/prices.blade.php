@@ -4,7 +4,7 @@
 <x-layouts.main
     :title="$content['title']"
     :description="$content['description']"
-    :structured-data="StructuredData::breadcrumbs([__('site.footer.prices') => LocalizedUrl::to('prices')])"
+    :structured-data="StructuredData::breadcrumbs([__('site.nav.prices') => LocalizedUrl::to('prices')])"
 >
     <div class="site-container grid items-end gap-6.5 pt-8.5 pb-12 wide:grid-cols-[1.5fr_1fr] wide:gap-14 wide:pb-20">
         <h1 class="text-display text-balance">{{ $content['heading'] }}</h1>

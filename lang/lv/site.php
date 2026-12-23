@@ -8,6 +8,7 @@ return [
         'home' => 'S&L Media sākumlapa',
         'work' => 'Darbi',
         'services' => 'Pakalpojumi',
+        'prices' => 'Cenas',
         'about' => 'Par mums',
         'contact' => 'Sazināties',
         'language' => 'Valoda',
@@ -84,7 +85,6 @@ return [
     ],
     'footer' => [
         'registration_number' => 'Reģ. nr.',
-        'prices' => 'Cenas',
         'privacy' => 'Privātuma politika',
     ],
 ];

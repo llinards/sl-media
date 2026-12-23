@@ -9,7 +9,7 @@
                 @endforeach
             </nav>
             <div class="flex flex-wrap gap-x-7.5 gap-y-2.5">
-                <a href="{{ LocalizedUrl::to('prices') }}" class="underline-offset-4 hover:underline">{{ __('site.footer.prices') }}</a>
+                <a href="{{ LocalizedUrl::to('prices') }}" class="underline-offset-4 hover:underline">{{ __('site.nav.prices') }}</a>
                 <a href="{{ LocalizedUrl::to('privacy') }}" class="underline-offset-4 hover:underline">{{ __('site.footer.privacy') }}</a>
             </div>
         </div>
