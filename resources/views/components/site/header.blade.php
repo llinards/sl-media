@@ -1,10 +1,10 @@
 @use('App\Support\LocalizedUrl')
 
 @php
-    $links = array_filter([
-        LocalizedUrl::to('home').'#work' => __('site.nav.work'),
+    $links = [
+        LocalizedUrl::to('projects.index') => __('site.nav.work'),
         LocalizedUrl::to('home').'#services' => __('site.nav.services'),
-    ]);
+    ];
 @endphp
 
 <header class="site-container relative flex items-center gap-3 py-5 text-[1.0625rem] font-medium wide:gap-8.5">

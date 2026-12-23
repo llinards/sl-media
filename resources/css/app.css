@@ -45,6 +45,10 @@
     --text-heading--line-height: 1.05;
     --text-heading--letter-spacing: -0.03em;
     --text-heading--font-weight: 800;
+    --text-subheading: clamp(1.75rem, 2.7vw, 2.5rem);
+    --text-subheading--line-height: 1.08;
+    --text-subheading--letter-spacing: -0.025em;
+    --text-subheading--font-weight: 800;
 }
 
 @utility site-container {

@@ -48,7 +48,7 @@
         <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}" />
 
         @fonts('site')
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
+        @vite(['resources/css/app.css', 'resources/css/motion.css', 'resources/js/app.js'])
     </head>
     <body class="site font-site flex min-h-screen flex-col bg-white text-lg/normal text-ink antialiased">
         <a href="#content" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-ink focus:p-4 focus:text-white">

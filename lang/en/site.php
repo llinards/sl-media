@@ -19,6 +19,13 @@ return [
         'lead' => 'We build new websites and online shops for businesses that have outgrown their old one.',
         'cta' => 'Tell us about your website',
     ],
+    'projects' => [
+        'title' => 'Our work',
+        'description' => 'Websites and online shops we have built for Latvian businesses.',
+        'heading' => 'Our work',
+        'view' => 'View project',
+        'image_alt' => ':name website',
+    ],
     'not_found' => [
         'title' => 'Page not found',
         'heading' => 'This page does not exist',

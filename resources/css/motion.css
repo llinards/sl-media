@@ -1,0 +1,66 @@
+/*
+ * Loaded on public pages only: @view-transition applies to a whole page, and
+ * the login and dashboard pages should not animate.
+ */
+
+/* Tall screenshots sit in a fixed frame, so they can pan like a real page */
+.project-frame {
+    container-type: size;
+    aspect-ratio: 1440 / 900;
+    overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    /* Screenshots settle into place while scrolling */
+    @supports (animation-timeline: view()) {
+        @keyframes settle {
+            from {
+                transform: translateY(90px) scale(0.95);
+            }
+            to {
+                transform: none;
+            }
+        }
+
+        @keyframes settle-small {
+            from {
+                transform: translateY(28px) scale(0.97);
+            }
+            to {
+                transform: none;
+            }
+        }
+
+        [data-project] .project-frame {
+            animation: settle-small linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 95%;
+        }
+
+        [data-project][data-wide] .project-frame {
+            animation-name: settle;
+        }
+    }
+
+    /* Hovering a project scrolls through the client's site */
+    @media (hover: hover) {
+        .project-frame img {
+            transition: transform 0.9s cubic-bezier(0.3, 0, 0.2, 1);
+        }
+
+        [data-project]:is(:hover, :focus-within) .project-frame img {
+            transform: translateY(min(0px, -100% + 100cqh));
+            transition: transform 6s cubic-bezier(0.45, 0.05, 0.4, 1) 0.15s;
+        }
+    }
+
+    /* A project opens into its own page */
+    @view-transition {
+        navigation: auto;
+    }
+
+    ::view-transition-group(*) {
+        animation-duration: 0.55s;
+        animation-timing-function: cubic-bezier(0.5, 0, 0.15, 1);
+    }
+}

@@ -19,6 +19,13 @@ return [
         'lead' => 'Izstrādājam jaunas mājaslapas un interneta veikalus uzņēmumiem, kuriem vecā lapa vairs neder.',
         'cta' => 'Pastāstiet par savu lapu',
     ],
+    'projects' => [
+        'title' => 'Darbi',
+        'description' => 'Mājaslapas un interneta veikali, ko esam izstrādājuši Latvijas uzņēmumiem.',
+        'heading' => 'Darbi',
+        'view' => 'Skatīt projektu',
+        'image_alt' => 'Mājaslapa „:name”',
+    ],
     'not_found' => [
         'title' => 'Lapa nav atrasta',
         'heading' => 'Šādas lapas nav',
