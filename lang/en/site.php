@@ -26,8 +26,6 @@ return [
         'items' => [
             ['title' => 'Business websites', 'text' => 'Built individually for you, not a ready-made template with your logo.'],
             ['title' => 'Online shops', 'text' => 'A Shopify store with a design made for your brand.'],
-            ['title' => 'Bookings and appointments', 'text' => 'Customers can book online, even when you’re closed.'],
-            ['title' => 'Multilingual websites', 'text' => 'Latvian, English or another language, so you can reach customers abroad too.'],
         ],
     ],
     'projects' => [
