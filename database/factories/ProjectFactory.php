@@ -34,6 +34,7 @@ class ProjectFactory extends Factory
             'solution' => $this->translated(),
             'challenge' => $this->translated(),
             'outcome' => $this->translated(),
+            'technologies' => ['Laravel', 'Tailwind CSS'],
             'desktop_image' => "projects/{$slug}/desktop.webp",
             'mobile_image' => "projects/{$slug}/mobile.webp",
             'before_image' => "projects/{$slug}/before.webp",
@@ -50,6 +51,7 @@ class ProjectFactory extends Factory
         return $this->state([
             'challenge' => null,
             'outcome' => null,
+            'technologies' => null,
             'mobile_image' => null,
             'before_image' => null,
         ]);

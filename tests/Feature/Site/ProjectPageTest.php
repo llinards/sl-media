@@ -27,10 +27,11 @@ it('shows every section that has content', function () {
         'slug' => 'pilns',
         'challenge' => ['lv' => 'Vecā lapa nestrādāja telefonā.', 'en' => 'x'],
         'outcome' => ['lv' => 'Klienti piesakās paši.', 'en' => 'x'],
+        'technologies' => ['Laravel', 'Livewire'],
     ]);
 
     $this->get('/darbi/pilns')->assertOk()
-        ->assertSeeInOrder(['Kas bija jārisina', 'Vecā lapa nestrādāja telefonā.', 'Ko izveidojām', 'Pirms un pēc', 'Kas mainījās', 'Klienti piesakās paši.', 'Tikpat ērta telefonā'])
+        ->assertSeeInOrder(['Tehnoloģijas', 'Laravel, Livewire', 'Kas bija jārisina', 'Vecā lapa nestrādāja telefonā.', 'Ko izveidojām', 'Pirms un pēc', 'Kas mainījās', 'Klienti piesakās paši.', 'Tikpat ērta telefonā'])
         ->assertSee('data-before-after', false)
         ->assertSee($project->imageUrl('before'))
         ->assertSee($project->imageUrl('mobile'));
@@ -42,6 +43,7 @@ it('leaves out sections that have no content', function () {
     $this->get('/darbi/iss')->assertOk()
         ->assertDontSee('Kas bija jārisina')
         ->assertDontSee('Kas mainījās')
+        ->assertDontSee('Tehnoloģijas')
         ->assertDontSee('data-before-after', false)
         ->assertDontSee('Tikpat ērta telefonā');
 });

@@ -30,6 +30,7 @@ class Project extends Model
             'solution' => 'array',
             'challenge' => 'array',
             'outcome' => 'array',
+            'technologies' => 'array',
         ];
     }
 

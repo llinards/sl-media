@@ -37,6 +37,7 @@ return [
         'visit' => 'Apmeklēt :host',
         'industry' => 'Nozare',
         'deliverables' => 'Ko izstrādājām',
+        'technologies' => 'Tehnoloģijas',
         'challenge' => 'Kas bija jārisina',
         'solution' => 'Ko izveidojām',
         'outcome' => 'Kas mainījās',

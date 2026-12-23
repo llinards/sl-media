@@ -37,6 +37,7 @@ return [
         'visit' => 'Visit :host',
         'industry' => 'Industry',
         'deliverables' => 'What we built',
+        'technologies' => 'Technologies',
         'challenge' => 'What needed solving',
         'solution' => 'Our solution',
         'outcome' => 'What changed',

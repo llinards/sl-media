@@ -33,6 +33,12 @@
                         <dd class="mt-0.5 text-[1.1875rem]/[1.35] font-bold">{{ $project->text($fact) }}</dd>
                     </div>
                 @endforeach
+                @if ($project->technologies)
+                    <div class="col-span-2">
+                        <dt class="text-base text-soft">{{ __('site.projects.technologies') }}</dt>
+                        <dd class="mt-0.5 text-[1.1875rem]/[1.35] font-bold">{{ implode(', ', $project->technologies) }}</dd>
+                    </div>
+                @endif
             </dl>
         </div>
 

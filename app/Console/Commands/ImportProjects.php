@@ -9,7 +9,7 @@ use Illuminate\Console\Command;
 use Illuminate\Http\File;
 use Illuminate\Support\Facades\Storage;
 
-#[Signature('projects:import')]
+#[Signature('projects:import {--update : Replace the texts of projects that are already there}')]
 #[Description('Add the first projects with their images, leaving existing projects untouched')]
 class ImportProjects extends Command
 {
@@ -18,12 +18,18 @@ class ImportProjects extends Command
      */
     public function handle(): int
     {
-        /** @var list<array{slug: string, name: string, url: string, color: string, summary: array{lv: string, en: string}, industry: array{lv: string, en: string}, deliverables: array{lv: string, en: string}, solution: array{lv: string, en: string}}> $projects */
+        /** @var list<array{slug: string, name: string, url: string, color: string, summary: array{lv: string, en: string}, industry: array{lv: string, en: string}, deliverables: array{lv: string, en: string}, solution: array{lv: string, en: string}, technologies: list<string>}> $projects */
         $projects = require database_path('data/projects.php');
 
         foreach ($projects as $index => $project) {
-            if (Project::where('slug', $project['slug'])->exists()) {
-                $this->components->twoColumnDetail($project['name'], 'already there, skipped');
+            $existing = Project::firstWhere('slug', $project['slug']);
+
+            if ($existing !== null) {
+                if ($this->option('update')) {
+                    $existing->update($project);
+                }
+
+                $this->components->twoColumnDetail($project['name'], $this->option('update') ? 'updated' : 'already there, skipped');
 
                 continue;
             }
