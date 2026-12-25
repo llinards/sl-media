@@ -12,6 +12,7 @@ use GuzzleHttp\Promise\PromiseInterface;
 use GuzzleHttp\Psr7\Utils;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
+use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 use Livewire\Livewire;
 
 beforeEach(fn () => Storage::fake('public'));
@@ -86,6 +87,19 @@ it('stores images in a bucket that refuses files with their own visibility, like
     $path = ProjectImage::store(UploadedFile::fake()->image('desktop.png', 1600, 1000), 'desktop');
 
     expect(array_keys($files))->toBe([$path, ...smallerVersions($path)]);
+});
+
+it('reads an uploaded screenshot from the bucket, where Laravel Cloud keeps it until the project is saved', function () {
+    config(['filesystems.disks.uploads' => [
+        'driver' => 's3', 'key' => 'key', 'secret' => 'secret', 'region' => 'auto', 'bucket' => 'uploads', 'retries' => 0,
+        'handler' => fn (CommandInterface $command): PromiseInterface => Create::promiseFor(new Result([
+            'Body' => Utils::streamFor(UploadedFile::fake()->image('desktop.png', 1600, 1000)->getContent()),
+        ])),
+    ]]);
+
+    $path = ProjectImage::store(new TemporaryUploadedFile('desktop.png', 'uploads'), 'desktop');
+
+    Storage::disk('public')->assertExists([$path, ...smallerVersions($path)]);
 });
 
 it('shows visitors the images from the bucket when there is one', function () {

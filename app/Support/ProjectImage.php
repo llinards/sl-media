@@ -34,7 +34,8 @@ class ProjectImage
     {
         [$maxWidth, $maxHeight] = self::SIZES[$variant];
 
-        $image = Image::fromUpload($file);
+        // Laravel Cloud keeps uploads in a bucket, and only get() can read them from there.
+        $image = Image::fromBytes($file->get());
         [$width, $height] = $image->dimensions();
         $visibleHeight = (int) round($maxHeight * max(1, $width / $maxWidth));
 
