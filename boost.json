@@ -13,7 +13,6 @@
         "fortify-development",
         "laravel-best-practices",
         "testing-best-practices",
-        "configure-nightwatch",
         "fluxui-development",
         "volt-development",
         "tailwindcss-development"

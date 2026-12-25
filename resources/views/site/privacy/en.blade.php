@@ -13,7 +13,6 @@
         <p>The request form sends us what you type into it: a website address, an email address and a message. Only the email address is required.</p>
         <p>We also save whether you used the website in Latvian or English, so we know which language to answer in.</p>
         <p>To keep the website secure, the server also stores your IP address and browser type during your visit.</p>
-        <p>To monitor how the website runs, we use a service called Laravel Nightwatch, which receives technical data about visits, including the IP address.</p>
 
         <h2>Why we need it</h2>
         <p>We use the data in your request only to answer you. We do this with your consent, which you give by sending the form.</p>

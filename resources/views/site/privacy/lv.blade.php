@@ -12,7 +12,6 @@
         <p>Pieteikuma formā saņemam to, ko tajā ierakstāt: mājaslapas adresi, e-pastu un ziņu. Obligāts ir tikai e-pasts.</p>
         <p>Saglabājam arī to, vai lapu skatījāties latviešu vai angļu valodā, lai zinātu, kurā valodā jums atbildēt.</p>
         <p>Lai lapa darbotos droši, serveris apmeklējuma laikā saglabā arī IP adresi un pārlūka veidu.</p>
-        <p>Lapas darbības uzraudzībai izmantojam pakalpojumu „Laravel Nightwatch”, kas saņem tehniskus datus par apmeklējumu, arī IP adresi.</p>
 
         <h2>Kāpēc tie vajadzīgi</h2>
         <p>Pieteikuma datus izmantojam tikai, lai jums atbildētu. To darām ar jūsu piekrišanu, ko dodat, nosūtot formu.</p>

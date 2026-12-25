@@ -13,7 +13,6 @@
         "intervention/image": "^4.2",
         "laravel/fortify": "^1.30",
         "laravel/framework": "^13.0",
-        "laravel/nightwatch": "^1.19",
         "laravel/tinker": "^3.0",
         "league/flysystem-aws-s3-v3": "^3.0",
         "livewire/flux": "*",
