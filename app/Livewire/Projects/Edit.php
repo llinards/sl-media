@@ -222,6 +222,7 @@ class Edit extends Component
         $project->save();
 
         ProjectImage::delete(array_values(array_diff($oldImages, $this->storedImages($project))));
+        array_map(fn (TemporaryUploadedFile $file): bool => $file->delete(), array_filter($this->uploads));
 
         $isNew = $this->project === null;
         $this->project = $project;

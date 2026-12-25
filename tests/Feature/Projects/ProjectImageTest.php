@@ -4,6 +4,12 @@ use App\Livewire\Projects\Edit;
 use App\Models\Project;
 use App\Models\User;
 use App\Support\ProjectImage;
+use Aws\CommandInterface;
+use Aws\Result;
+use Aws\S3\Exception\S3Exception;
+use GuzzleHttp\Promise\Create;
+use GuzzleHttp\Promise\PromiseInterface;
+use GuzzleHttp\Psr7\Utils;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
 use Livewire\Livewire;
@@ -58,3 +64,48 @@ it('shows visitors the smaller versions', function (string $address) {
         ->assertSee(url('/storage/projects/storex-800.webp').' 800w', false)
         ->assertSee(url('/storage/projects/storex-1200.webp').' 1200w', false);
 })->with(['/', '/darbi', '/darbi/storex']);
+
+it('stores images in a bucket that refuses files with their own visibility, like the ones on Laravel Cloud', function () {
+    $files = [];
+    Storage::forgetDisk('public');
+    config(['filesystems.disks.public' => [
+        'driver' => 's3', 'key' => 'key', 'secret' => 'secret', 'region' => 'auto', 'bucket' => 'images', 'retries' => 0,
+        'handler' => function (CommandInterface $command) use (&$files): PromiseInterface {
+            if ($command['ACL'] === 'public-read') {
+                return Create::rejectionFor(new S3Exception('Not implemented', $command, ['code' => 'NotImplemented']));
+            }
+
+            if ($command->getName() === 'PutObject') {
+                $files[$command['Key']] = (string) $command['Body'];
+            }
+
+            return Create::promiseFor(new Result(['Body' => Utils::streamFor($files[$command['Key']])]));
+        },
+    ]]);
+
+    $path = ProjectImage::store(UploadedFile::fake()->image('desktop.png', 1600, 1000), 'desktop');
+
+    expect(array_keys($files))->toBe([$path, ...smallerVersions($path)]);
+});
+
+it('shows visitors the images from the bucket when there is one', function () {
+    config(['filesystems.disks.public.url' => 'https://images.example.com']);
+    Storage::forgetDisk('public');
+    Project::factory()->create([
+        'slug' => 'storex', 'desktop_image' => 'projects/desktop.webp', 'mobile_image' => 'projects/mobile.webp', 'before_image' => 'projects/before.webp',
+    ]);
+
+    $this->get('/darbi/storex')->assertOk()
+        ->assertSee('https://images.example.com/projects/desktop-800.webp 800w', false)
+        ->assertSee('https://images.example.com/projects/mobile.webp')
+        ->assertSee('https://images.example.com/projects/before.webp')
+        ->assertDontSee('/storage/projects');
+});
+
+it('keeps the images on the address the visitor uses when there is no bucket', function () {
+    Storage::forgetDisk('public');
+    Project::factory()->create(['slug' => 'storex', 'desktop_image' => 'projects/desktop.webp']);
+
+    $this->get('https://www.slmedia.lv/darbi/storex')->assertOk()
+        ->assertSee('https://www.slmedia.lv/storage/projects/desktop-800.webp 800w', false);
+});

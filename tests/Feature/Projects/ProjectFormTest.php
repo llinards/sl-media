@@ -150,6 +150,18 @@ it('gives a replaced image a new address and removes the old file', function () 
     Storage::disk('public')->assertExists([$project->desktop_image, $project->mobile_image, $project->before_image])->assertMissing($old);
 });
 
+it('deletes the uploaded original once the project is saved', function () {
+    $form = newProjectForm()->set('uploads.desktop', UploadedFile::fake()->image('desktop.png', 1600, 1000));
+    $upload = $form->get('uploads.desktop');
+
+    $form->set('name', '')->call('save')->assertHasErrors(['name']);
+    expect($upload->exists())->toBeTrue();
+
+    $form->set('name', 'Jauns Projekts')->call('save')->assertHasNoErrors();
+    expect($upload->exists())->toBeFalse();
+    Storage::disk('public')->assertExists(Project::sole()->desktop_image);
+});
+
 it('removes an optional image only when the project is saved', function () {
     $project = projectWithImages();
     $old = $project->before_image;

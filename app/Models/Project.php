@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Attributes\Scope;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 
 class Project extends Model
@@ -80,7 +81,7 @@ class Project extends Model
     {
         $path = $this->getAttribute("{$variant}_image");
 
-        return $path === null ? null : asset("storage/{$path}");
+        return $path === null ? null : asset(Storage::disk('public')->url($path));
     }
 
     /**
@@ -88,7 +89,7 @@ class Project extends Model
      */
     public function previewUrl(int $width): ?string
     {
-        return $this->desktop_image === null ? null : asset('storage/'.ProjectImage::previewPath($this->desktop_image, $width));
+        return $this->desktop_image === null ? null : asset(Storage::disk('public')->url(ProjectImage::previewPath($this->desktop_image, $width)));
     }
 
     /**

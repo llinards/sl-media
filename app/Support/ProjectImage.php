@@ -28,6 +28,7 @@ class ProjectImage
      * Store an uploaded screenshot as a smaller WebP image, keeping its top part when it is too long.
      *
      * Every image gets a new file name, so visitors never see an old one from their browser's memory.
+     * The disk decides that images are public, because buckets on Laravel Cloud refuse files that ask for it.
      */
     public static function store(UploadedFile $file, string $variant): string
     {
@@ -42,7 +43,7 @@ class ProjectImage
             ->scale(width: $maxWidth)
             ->toWebp()
             ->quality(80)
-            ->storePublicly('projects', 'public');
+            ->store('projects', 'public');
 
         if ($path === false) {
             throw new RuntimeException("The {$variant} image could not be stored.");
@@ -69,7 +70,7 @@ class ProjectImage
         foreach (self::PREVIEW_WIDTHS as $previewWidth) {
             $preview = self::previewPath($path, $previewWidth);
 
-            if ($firstScreen->scale(width: $previewWidth)->storePubliclyAs(dirname($preview), basename($preview), 'public') === false) {
+            if ($firstScreen->scale(width: $previewWidth)->storeAs(dirname($preview), basename($preview), 'public') === false) {
                 throw new RuntimeException("The image {$preview} could not be stored.");
             }
         }
