@@ -18,14 +18,15 @@
         <p>Pieteikuma datus izmantojam tikai, lai jums atbildētu. To darām ar jūsu piekrišanu, ko dodat, nosūtot formu.</p>
 
         <h2>Kur dati glabājas</h2>
-        <p>Pieteikums tiek saglabāts šīs mājaslapas serverī un nosūtīts mums e-pastā. Serveri nodrošina „DigitalOcean”, e-pastus izsūta „Mailtrap”, un mūsu pastkasti uztur „Google”.</p>
-        <p>„DigitalOcean”, „Mailtrap”, „Google” un „Laravel” ir ASV uzņēmumi, tāpēc daļa datu var tikt apstrādāta ārpus Eiropas Savienības.</p>
+        <p>Pieteikums tiek saglabāts šīs mājaslapas datubāzē un nosūtīts mums e-pastā. Mājaslapu un datubāzi uztur „Laravel Cloud”, lapas un attēlus piegādā „Cloudflare”, e-pastus izsūta „Mailtrap”, un mūsu pastkasti uztur „Google”.</p>
+        <p>„Laravel”, „Cloudflare”, „Mailtrap” un „Google” ir ASV uzņēmumi, tāpēc daļa datu var tikt apstrādāta ārpus Eiropas Savienības.</p>
         <p>Pieteikumu glabājam tik ilgi, cik vajadzīgs, lai jums atbildētu un vienotos par darbu, vai līdz lūdzat to dzēst.</p>
 
         <h2>Sīkdatnes</h2>
         <p>
-            Izmantojam tikai divas nepieciešamās sīkdatnes: „{{ config('session.cookie') }}” un „XSRF-TOKEN”. Tās vajadzīgas, lai forma darbotos
-            droši, un beidzas {{ config('session.lifetime') }} minūtes pēc pēdējās darbības lapā. Reklāmas un analītikas sīkdatņu šeit nav.
+            Izmantojam tikai nepieciešamās sīkdatnes. „{{ config('session.cookie') }}” un „XSRF-TOKEN” vajadzīgas, lai forma darbotos
+            droši, un beidzas {{ config('session.lifetime') }} minūtes pēc pēdējās darbības lapā. „__cf_bm” izmanto „Cloudflare”, lai atšķirtu
+            cilvēkus no robotiem, un tā beidzas pēc 30 minūtēm. Reklāmas un analītikas sīkdatņu šeit nav.
         </p>
 
         <h2>Jūsu tiesības</h2>

@@ -19,14 +19,15 @@
         <p>We use the data in your request only to answer you. We do this with your consent, which you give by sending the form.</p>
 
         <h2>Where it is stored</h2>
-        <p>Your request is saved on this website’s server and sent to us by email. DigitalOcean provides the server, Mailtrap sends the emails, and Google hosts our mailbox.</p>
-        <p>DigitalOcean, Mailtrap, Google and Laravel are US companies, so some of the data may be processed outside the European Union.</p>
+        <p>Your request is saved in this website’s database and sent to us by email. Laravel Cloud hosts the website and the database, Cloudflare delivers the pages and images, Mailtrap sends the emails, and Google hosts our mailbox.</p>
+        <p>Laravel, Cloudflare, Mailtrap and Google are US companies, so some of the data may be processed outside the European Union.</p>
         <p>We keep your request for as long as we need to answer you and agree on the work, or until you ask us to delete it.</p>
 
         <h2>Cookies</h2>
         <p>
-            We use only two necessary cookies: “{{ config('session.cookie') }}” and “XSRF-TOKEN”. They keep the form secure and expire
-            {{ config('session.lifetime') }} minutes after your last action on the website. There are no advertising or analytics cookies.
+            We use only necessary cookies. “{{ config('session.cookie') }}” and “XSRF-TOKEN” keep the form secure and expire
+            {{ config('session.lifetime') }} minutes after your last action on the website. Cloudflare uses “__cf_bm” to tell people from bots,
+            and it expires after 30 minutes. There are no advertising or analytics cookies.
         </p>
 
         <h2>Your rights</h2>
